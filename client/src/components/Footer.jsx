@@ -19,7 +19,7 @@ export default function Footer({ onOpenInquiriesModal }) {
             />
           </a>
           <div>
-            © {new Date().getFullYear()} Aventa Enterprise · Rajkot, Gujarat - 360 002.
+            © {new Date().getFullYear()} Aventa Enterprise · Rameshwar Chowk, Opp. Kesav Hardware, Bol Bala Main Road, Rajkot, Gujarat - 360 002.
           </div>
         </div>
 

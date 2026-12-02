@@ -49,7 +49,8 @@ export default function ContactSection({ collectionName }) {
               <MapPin size={20} color="var(--brass)" style={{ marginTop: '4px', flexShrink: 0 }} />
               <div>
                 <strong>Aventa Enterprise</strong><br />
-                Rajkot, Gujarat - 360 002.
+                Rameshwar Chowk, Opp. Kesav Hardware,<br />
+                Bol Bala Main Road, Rajkot, Gujarat - 360 002.
               </div>
             </div>
           </address>

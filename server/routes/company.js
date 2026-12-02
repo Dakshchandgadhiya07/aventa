@@ -7,11 +7,12 @@ const companyProfile = {
   tagline: "Born from contrast, designed for harmony.",
   subtext: "Premium stainless steel bathroom accessories manufactured in Rajkot, Gujarat. Direct supply to homeowners, contractors, architects, and dealer networks pan-India.",
   address: {
+    street: "Rameshwar Chowk, Opp. Kesav Hardware, Bol Bala Main Road",
     city: "Rajkot",
     state: "Gujarat",
     pincode: "360 002",
     country: "India",
-    formatted: "Rajkot, Gujarat - 360 002"
+    formatted: "Rameshwar Chowk, Opp. Kesav Hardware, Bol Bala Main Road, Rajkot, Gujarat - 360 002."
   },
   contacts: {
     primaryPhone: "+91 97372 47396",

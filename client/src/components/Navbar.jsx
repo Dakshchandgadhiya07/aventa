@@ -235,8 +235,8 @@ export default function Navbar({
 
             <div style={{ marginTop: '16px', textAlign: 'center', fontSize: '12px', color: 'var(--muted)' }}>
               <p style={{ fontWeight: 600, color: 'var(--ink)', margin: 0, fontSize: '13px' }}>Aventa Enterprise</p>
-              <p style={{ margin: '3px 0 0' }}>Rajkot, Gujarat - 360 002</p>
-              <p style={{ margin: '3px 0 0', color: 'var(--brass-dark)', fontWeight: 600 }}>+91 97372 47396</p>
+              <p style={{ margin: '3px 0 0', lineHeight: 1.45 }}>Rameshwar Chowk, Opp. Kesav Hardware, Bol Bala Main Road, Rajkot, Gujarat - 360 002.</p>
+              <p style={{ margin: '4px 0 0', color: 'var(--brass-dark)', fontWeight: 600 }}>+91 97372 47396</p>
             </div>
           </div>
         </div>,
