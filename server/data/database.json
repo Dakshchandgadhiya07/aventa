@@ -1,0 +1,36 @@
+{
+  "inquiries": [
+    {
+      "id": "INQ-MX0FHJ6T-509",
+      "name": "Test Customer",
+      "phone": "+91 97372 47396",
+      "email": "",
+      "city": "Rajkot",
+      "message": "Interested in Rachnam Towel Rack and Robe Hook",
+      "product": "Towel Rack 24”",
+      "finish": "PVD Brush Gold",
+      "code": "RCH-BG-06",
+      "mrp": 4843,
+      "collection": null,
+      "createdAt": "2026-11-28T13:10:39.461Z",
+      "status": "new"
+    }
+  ],
+  "dealerInquiries": [
+    {
+      "id": "DLR-MX0FHJC0-747",
+      "businessName": "Gujarat Hardware Emporium",
+      "contactPerson": "Bhavin Shah",
+      "phone": "+91 98980 12345",
+      "email": "",
+      "city": "Surat",
+      "state": "Gujarat",
+      "gstNumber": "",
+      "estimatedVolume": "1 Lakh - 3 Lakh/month",
+      "message": "",
+      "createdAt": "2026-11-28T13:10:39.648Z",
+      "status": "pending_review"
+    }
+  ],
+  "brochureDownloads": []
+}

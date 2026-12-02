@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventa Enterprise · 3D Spatial WebGL Architecture & Luxury Hardware</title>
+  <meta name="description" content="Experience Aventa's premium stainless steel bathroom fixtures in real-time 3D spatial WebGL. Customize PVD finishes, inspect internal engineering, and enquire direct with Rajkot manufacturers.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="spatial.css">
+
+  <!-- Three.js, Controls & TWEEN Animation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tween.js/18.6.4/tween.umd.js"></script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="spatial-nav">
+    <div class="wrap nav-bar">
+      <div class="brand-wrap">
+        <a href="#top" aria-label="Aventa Enterprise 3D Spatial Showroom">
+          <img src="/logo.png" alt="Aventa Enterprise" width="220" height="42">
+        </a>
+        <span class="version-pill">3D Spatial Showroom</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#studio">3D Configurator</a>
+        <a href="#collections">Collections</a>
+        <a href="#categories">Categories</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#engineering">Engineering Lab</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Switcher button to compare with Website 1 -->
+        <a href="/" class="btn ghost sm" target="_blank" title="Open first website in another tab to compare">
+          <span>Compare with Website 1 ↗</span>
+        </a>
+        <a href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20am%20browsing%20your%203D%20Spatial%20Showroom." class="btn sm" target="_blank">
+          WhatsApp Direct
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO: 3D WEBGL SPATIAL STUDIO & CONFIGURATOR
+       ========================================================================== -->
+  <section class="spatial-hero" id="studio">
+    <div class="spatial-radial-glow"></div>
+    <canvas id="hero-webgl-canvas"></canvas>
+
+    <!-- Model Switcher Ribbon (Top Center) -->
+    <div class="model-switch-ribbon">
+      <button class="model-tab-btn active" data-model="towelRack" onclick="switchSpatialModel('towelRack', this)">
+        Towel Rack 24”
+      </button>
+      <button class="model-tab-btn" data-model="glassCorner" onclick="switchSpatialModel('glassCorner', this)">
+        8mm Glass Corner
+      </button>
+      <button class="model-tab-btn" data-model="soapDispenser" onclick="switchSpatialModel('soapDispenser', this)">
+        Liquid Dispenser
+      </button>
+      <button class="model-tab-btn" data-model="grabBar" onclick="switchSpatialModel('grabBar', this)">
+        Safety Grab Bar
+      </button>
+      <button class="model-tab-btn" data-model="khuti" onclick="switchSpatialModel('khuti', this)">
+        4-in-1 Khuti
+      </button>
+    </div>
+
+    <!-- Floating Specs HUD (Left Side) -->
+    <div class="hero-specs-hud">
+      <p class="eyebrow">Realtime 3D Configurator</p>
+      <h2 style="font-size: 28px; line-height: 1.15; margin: 4px 0;" id="hud-model-title">Rachnam 24” Towel Rack</h2>
+      <span class="hud-code" id="hud-model-code">MODEL: RCH-06 · SS 304</span>
+
+      <div class="hud-spec-row">
+        <span>Active PVD:</span>
+        <span id="hud-model-finish" style="color: var(--brass); font-weight: 600;">PVD Rose Gold</span>
+      </div>
+      <div class="hud-spec-row">
+        <span>Alloy Grade:</span>
+        <span id="hud-model-grade">Austenitic SS 304</span>
+      </div>
+      <div class="hud-spec-row">
+        <span>Load Tested:</span>
+        <span id="hud-model-load">45 kg Dynamic Load</span>
+      </div>
+      <div class="hud-spec-row">
+        <span>Deposition:</span>
+        <span id="hud-model-coating">Multi-Layer Vacuum PVD</span>
+      </div>
+      <div class="hud-spec-row">
+        <span>Price:</span>
+        <span style="color: var(--brass); font-weight: 600;">Price on Enquiry</span>
+      </div>
+
+      <a id="hero-wa-btn" class="btn sm" style="width: 100%; margin-top: 18px;" href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20customized%20the%203D%20Showroom." target="_blank">
+        Enquire This 3D Finish
+      </a>
+    </div>
+
+    <!-- 3D Action Tools (Right Side) -->
+    <div class="hero-3d-tools">
+      <button class="tool-hud-btn" id="tool-explode-btn" onclick="toggleSpatialExplode()" title="Explode assembly to inspect internal screws and brackets">
+        <span>Explode Assembly</span>
+      </button>
+      <button class="tool-hud-btn" id="tool-wireframe-btn" onclick="toggleSpatialWireframe()" title="Toggle architectural holographic wireframe">
+        <span>X-Ray Alloy</span>
+      </button>
+      <button class="tool-hud-btn active" id="tool-spin-btn" onclick="toggleSpatialSpin()" title="Toggle continuous auto-rotation">
+        <span>Auto-Rotate</span>
+      </button>
+      <button class="tool-hud-btn" onclick="resetSpatialCamera()" title="Reset perspective camera">
+        <span>Reset Camera</span>
+      </button>
+    </div>
+
+    <!-- Hint -->
+    <div class="hero-hint">
+      <span>✦ Drag mouse to rotate 360° · Scroll to zoom · Click swatches to morph metallic finishes ✦</span>
+    </div>
+
+    <!-- Finish Morpher Dock (Bottom Center) -->
+    <div class="hero-finish-dock">
+      <span class="dock-label">Morph Finish:</span>
+      <button class="dock-swatch active" style="background: linear-gradient(135deg, #e8a598 0%, #b86b5d 100%);" title="PVD Rose Gold" onclick="setSpatialFinish('rosegold', this)"></button>
+      <button class="dock-swatch" style="background: linear-gradient(135deg, #e0be75 0%, #a88432 100%);" title="PVD Brush Gold" onclick="setSpatialFinish('gold', this)"></button>
+      <button class="dock-swatch" style="background: linear-gradient(135deg, #323338 0%, #111214 100%);" title="Jet Black" onclick="setSpatialFinish('black', this)"></button>
+      <button class="dock-swatch" style="background: linear-gradient(135deg, #f0f2f5 0%, #9ca0a6 100%);" title="Mirror Chrome" onclick="setSpatialFinish('chrome', this)"></button>
+      <button class="dock-swatch" style="background: linear-gradient(135deg, #c5c9cf 0%, #767a80 100%);" title="Satin Stainless Steel" onclick="setSpatialFinish('satin', this)"></button>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       COLLECTIONS SECTION
+       ========================================================================== -->
+  <section class="spatial-collections" id="collections">
+    <div class="wrap">
+      <div style="max-width: 640px;">
+        <p class="eyebrow">Design Heritage · Rajkot Manufacturing</p>
+        <h2>Six Core Design Collections</h2>
+        <p class="sub">
+          Architectural hardware collections manufactured in austenitic stainless steel alloy with vacuum PVD surface treatments.
+        </p>
+      </div>
+
+      <div class="collections-grid-3d">
+        <!-- Rachnam -->
+        <div class="col-card-3d active" onclick="switchSpatialModel('towelRack')">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="dev-text" lang="hi">रचनम्</span>
+              <span style="font-size: 11px; text-transform: uppercase; color: var(--brass); letter-spacing: 0.1em; border: 1px solid rgba(205,176,122,0.3); padding: 2px 8px; border-radius: 999px;">Flagship</span>
+            </div>
+            <h3 style="font-size: 26px; margin: 8px 0 4px;">Rachnam Collection</h3>
+            <p style="color: var(--muted); font-size: 13.5px; line-height: 1.5;">Solid square profile bathroom hardware in heavy SS 304 with four vacuum PVD coatings.</p>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 14px;">
+            <span style="font-size: 12px; color: var(--brass);">Active in 3D Studio</span>
+            <span style="color: var(--brass); font-size: 18px;">↗</span>
+          </div>
+        </div>
+
+        <!-- Divyam -->
+        <div class="col-card-3d" onclick="switchSpatialModel('towelRack')">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="dev-text" lang="hi">दिव्यम्</span>
+              <span style="font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em;">Curved Series</span>
+            </div>
+            <h3 style="font-size: 26px; margin: 8px 0 4px;">Divyam Collection</h3>
+            <p style="color: var(--muted); font-size: 13.5px; line-height: 1.5;">Ergonomic curved silhouette with fluid contouring and high-gloss mirror chrome finish.</p>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 14px;">
+            <span style="font-size: 12px; color: var(--muted);">Explore Collection</span>
+            <span style="color: var(--muted); font-size: 18px;">↗</span>
+          </div>
+        </div>
+
+        <!-- Kavyam -->
+        <div class="col-card-3d">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="dev-text" lang="hi">काव्यम्</span>
+              <span style="font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em;">Modernist</span>
+            </div>
+            <h3 style="font-size: 26px; margin: 8px 0 4px;">Kavyam Collection</h3>
+            <p style="color: var(--muted); font-size: 13.5px; line-height: 1.5;">Minimalist round profile hardware designed for contemporary urban residential bathrooms.</p>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 14px;">
+            <span style="font-size: 12px; color: var(--muted);">Explore Collection</span>
+            <span style="color: var(--muted); font-size: 18px;">↗</span>
+          </div>
+        </div>
+
+        <!-- Satyam -->
+        <div class="col-card-3d">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="dev-text" lang="hi">सत्यम्</span>
+              <span style="font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em;">Linear Heavy</span>
+            </div>
+            <h3 style="font-size: 26px; margin: 8px 0 4px;">Satyam Collection</h3>
+            <p style="color: var(--muted); font-size: 13.5px; line-height: 1.5;">Angular architectural edges with solid brass mounting brackets and concealed fasteners.</p>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 14px;">
+            <span style="font-size: 12px; color: var(--muted);">Explore Collection</span>
+            <span style="color: var(--muted); font-size: 18px;">↗</span>
+          </div>
+        </div>
+
+        <!-- Shivam -->
+        <div class="col-card-3d">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="dev-text" lang="hi">शिवम्</span>
+              <span style="font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em;">Value Grade</span>
+            </div>
+            <h3 style="font-size: 26px; margin: 8px 0 4px;">Shivam Collection</h3>
+            <p style="color: var(--muted); font-size: 13.5px; line-height: 1.5;">High durability SS 304 + J4 grade stainless steel engineered for cost-effective projects.</p>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 14px;">
+            <span style="font-size: 12px; color: var(--muted);">Explore Collection</span>
+            <span style="color: var(--muted); font-size: 18px;">↗</span>
+          </div>
+        </div>
+
+        <!-- Sundram -->
+        <div class="col-card-3d">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="dev-text" lang="hi">सुन्दरम्</span>
+              <span style="font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.1em;">Architectural</span>
+            </div>
+            <h3 style="font-size: 26px; margin: 8px 0 4px;">Sundram Collection</h3>
+            <p style="color: var(--muted); font-size: 13.5px; line-height: 1.5;">Hand-polished mirror chrome and brushed stainless accessories with seamless corner joints.</p>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 14px;">
+            <span style="font-size: 12px; color: var(--muted);">Explore Collection</span>
+            <span style="color: var(--muted); font-size: 18px;">↗</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PRODUCT CATEGORIES AVAILABLE (SHOWCASE)
+       ========================================================================== -->
+  <section class="spatial-categories" id="categories">
+    <div class="wrap">
+      <div style="max-width: 680px;">
+        <p class="eyebrow">Functional Spatial Directory</p>
+        <h2>Product Categories Available</h2>
+        <p class="sub">
+          Six specialized bathroom fixture categories precision-engineered in high-grade stainless steel and 8mm toughened glass. Select any category card to filter matching models.
+        </p>
+      </div>
+
+      <div class="spatial-category-grid">
+        <!-- Cat 1 -->
+        <div class="cat-card-3d" data-cat-trigger="towel-hardware">
+          <div class="cat-pedestal-3d">
+            <span class="cat-badge-top">Flagship Range</span>
+            <img src="/images/products/r_TOWEL_RACK_EDIT.webp" alt="Towel Racks">
+            <span class="cat-badge-price">Price on Enquiry</span>
+          </div>
+          <div class="cat-body-3d">
+            <div class="cat-subtitle-row">
+              <span class="cat-sub-text">Folding Racks · Multi-Rods</span>
+              <span class="cat-count-badge">15 Models</span>
+            </div>
+            <h3 class="cat-title-3d">Towel Racks & Multi-Bars</h3>
+            <p class="cat-mat-badge">SS 304 Grade</p>
+            <p class="cat-desc-3d">Heavy 24” folding racks, multi-rods, and curved towel bars crafted for luxury master baths and boutique hotels.</p>
+            <div class="cat-action-bar-3d">
+              <span style="font-size: 13px; font-weight: 600; color: var(--brass);">Filter Catalog →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cat 2 -->
+        <div class="cat-card-3d" data-cat-trigger="glass-shelves">
+          <div class="cat-pedestal-3d">
+            <span class="cat-badge-top">Architectural</span>
+            <img src="/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM_BLACK.webp" alt="Glass Shelves">
+            <span class="cat-badge-price">Price on Enquiry</span>
+          </div>
+          <div class="cat-body-3d">
+            <div class="cat-subtitle-row">
+              <span class="cat-sub-text">8mm Toughened Beveled</span>
+              <span class="cat-count-badge">2 Models</span>
+            </div>
+            <h3 class="cat-title-3d">Glass Shelves & Corner Racks</h3>
+            <p class="cat-mat-badge">Tempered Glass & SS 304</p>
+            <p class="cat-desc-3d">8mm heavy beveled toughened glass with stainless steel safety guard rails and solid brass wall brackets.</p>
+            <div class="cat-action-bar-3d">
+              <span style="font-size: 13px; font-weight: 600; color: var(--brass);">Filter Catalog →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cat 3 -->
+        <div class="cat-card-3d" data-cat-trigger="soap-dispensers">
+          <div class="cat-pedestal-3d">
+            <span class="cat-badge-top">Best Seller</span>
+            <img src="/images/products/r_LIQUID_DISPENSER_EDIT.webp" alt="Soap Dispensers">
+            <span class="cat-badge-price">Price on Enquiry</span>
+          </div>
+          <div class="cat-body-3d">
+            <div class="cat-subtitle-row">
+              <span class="cat-sub-text">Single · Double · Frosted</span>
+              <span class="cat-count-badge">29 Models</span>
+            </div>
+            <h3 class="cat-title-3d">Soap Dishes & Dispensers</h3>
+            <p class="cat-mat-badge">SS 304 & Brass Pumps</p>
+            <p class="cat-desc-3d">Single, double, and frosted glass soap dishes with leak-proof heavy brass liquid soap pump dispensers.</p>
+            <div class="cat-action-bar-3d">
+              <span style="font-size: 13px; font-weight: 600; color: var(--brass);">Filter Catalog →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cat 4 -->
+        <div class="cat-card-3d" data-cat-trigger="toothbrush-holders">
+          <div class="cat-pedestal-3d">
+            <span class="cat-badge-top">Essential</span>
+            <img src="/images/products/r_GLASS_TOOTH_BRUSH_HOLDER_EDIT.webp" alt="Toothbrush Holders">
+            <span class="cat-badge-price">Price on Enquiry</span>
+          </div>
+          <div class="cat-body-3d">
+            <div class="cat-subtitle-row">
+              <span class="cat-sub-text">Wall Mounted Tumblers</span>
+              <span class="cat-count-badge">17 Models</span>
+            </div>
+            <h3 class="cat-title-3d">Toothbrush & Tumbler Holders</h3>
+            <p class="cat-mat-badge">SS 304 & Frosted Glass</p>
+            <p class="cat-desc-3d">Single and dual cup combination wall-mounted fixtures with anti-rattle silicone dampeners.</p>
+            <div class="cat-action-bar-3d">
+              <span style="font-size: 13px; font-weight: 600; color: var(--brass);">Filter Catalog →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cat 5 -->
+        <div class="cat-card-3d" data-cat-trigger="robe-hooks">
+          <div class="cat-pedestal-3d">
+            <span class="cat-badge-top">Heavy Duty</span>
+            <img src="/images/products/comm_MULTI_COLLECTION_VZ_5409_4_IN_1_KHOOTI_EDIT.webp" alt="Robe Hooks">
+            <span class="cat-badge-price">Price on Enquiry</span>
+          </div>
+          <div class="cat-body-3d">
+            <div class="cat-subtitle-row">
+              <span class="cat-sub-text">Square Hooks · Quad Strips</span>
+              <span class="cat-count-badge">12 Models</span>
+            </div>
+            <h3 class="cat-title-3d">Robe Hooks & 4-in-1 Khuti</h3>
+            <p class="cat-mat-badge">Solid Brass & SS 304</p>
+            <p class="cat-desc-3d">Architectural square khuti, napkin stands, rings, and heavy 4-in-1 multipurpose strip hardware.</p>
+            <div class="cat-action-bar-3d">
+              <span style="font-size: 13px; font-weight: 600; color: var(--brass);">Filter Catalog →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cat 6 -->
+        <div class="cat-card-3d" data-cat-trigger="commercial-hygiene">
+          <div class="cat-pedestal-3d">
+            <span class="cat-badge-top">Hospitality Grade</span>
+            <img src="/images/products/comm_MULTI_COLLECTION_VZ_5408_GRAB_BAR_REVISE_EDIT.webp" alt="Commercial Fixtures">
+            <span class="cat-badge-price">Price on Enquiry</span>
+          </div>
+          <div class="cat-body-3d">
+            <div class="cat-subtitle-row">
+              <span class="cat-sub-text">18” Grab Bars · Sanitary Sets</span>
+              <span class="cat-count-badge">6 Models</span>
+            </div>
+            <h3 class="cat-title-3d">Commercial & Safety Fixtures</h3>
+            <p class="cat-mat-badge">Heavy Anti-Slip SS 304</p>
+            <p class="cat-desc-3d">18” Safety grab bars, toilet paper dispensers, and stainless sanitary brush sets for homes & hospitality.</p>
+            <div class="cat-action-bar-3d">
+              <span style="font-size: 13px; font-weight: 600; color: var(--brass);">Filter Catalog →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PRODUCT CATALOG WITH INSTANT FILTERING & 3D TILT
+       ========================================================================== -->
+  <section class="spatial-catalog" id="catalog">
+    <div class="wrap">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;">
+        <div>
+          <p class="eyebrow">Factory Inventory · Direct Supply</p>
+          <h2>Interactive Products Catalog</h2>
+          <p class="sub" id="catalog-results-count">Showing 73 Models</p>
+        </div>
+
+        <!-- Collection Tab Pills -->
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="pill-btn col-tab-pill active" data-col-id="all">All (73)</button>
+          <button class="pill-btn col-tab-pill" data-col-id="rachnam">Rachnam</button>
+          <button class="pill-btn col-tab-pill" data-col-id="divyam">Divyam</button>
+          <button class="pill-btn col-tab-pill" data-col-id="kavyam">Kavyam</button>
+          <button class="pill-btn col-tab-pill" data-col-id="satyam">Satyam</button>
+          <button class="pill-btn col-tab-pill" data-col-id="shivam">Shivam</button>
+          <button class="pill-btn col-tab-pill" data-col-id="sundram">Sundram</button>
+          <button class="pill-btn col-tab-pill" data-col-id="commercial">Commercial</button>
+        </div>
+      </div>
+
+      <!-- Search & Finish Selectors -->
+      <div class="catalog-controls">
+        <div class="catalog-search-box">
+          <input type="text" id="spatial-search-input" placeholder="Search accessories by name, code (e.g. Towel rack, RCH-06, Grab bar)...">
+        </div>
+        <select class="catalog-filter-select" id="spatial-finish-select">
+          <option value="">All PVD & Chrome Finishes</option>
+          <option value="BG">PVD Brush Gold</option>
+          <option value="RG">PVD Rose Gold</option>
+          <option value="G">PVD Gold</option>
+          <option value="ZB">Jet Black</option>
+          <option value="C">Mirror Chrome</option>
+          <option value="ST">Satin Stainless Steel</option>
+        </select>
+        <button class="btn ghost sm" onclick="clearSpatialFilters()">Clear Filters</button>
+      </div>
+
+      <!-- Dynamic Grid -->
+      <div class="products-grid-3d" id="spatial-products-grid">
+        <!-- Rendered via spatial-catalog.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ENGINEERING & QUALITY LAB
+       ========================================================================== -->
+  <section class="spatial-lab" id="engineering">
+    <div class="wrap">
+      <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+        <p class="eyebrow">Precision Metallurgy</p>
+        <h2>Aventa Engineering & Quality Lab</h2>
+        <p class="sub">
+          Unlike decorative zinc-alloy fittings, Aventa accessories are machined from solid austenitic stainless steel and treated with cathodic arc vacuum PVD deposition.
+        </p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="lab-card">
+          <div class="lab-stat-number">SS 304</div>
+          <h3 style="font-size: 22px; margin-bottom: 8px;">Austenitic Alloy Core</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6;">
+            18% Chromium and 8% Nickel composition creates an invisible passive oxide film that self-heals in humid, chlorine-rich bathroom atmospheres.
+          </p>
+        </div>
+
+        <div class="lab-card">
+          <div class="lab-stat-number">0.4 µm</div>
+          <h3 style="font-size: 22px; margin-bottom: 8px;">Cathodic Arc PVD</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6;">
+            Titanium nitride ions are vaporized under high vacuum and bonded at molecular level, delivering 4x higher surface hardness than traditional electroplating.
+          </p>
+        </div>
+
+        <div class="lab-card">
+          <div class="lab-stat-number">45 kg+</div>
+          <h3 style="font-size: 22px; margin-bottom: 8px;">Mechanical Shear Load</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6;">
+            Concealed stainless steel grub screw anchors and solid wall flanges eliminate drooping, sagging, or wall-bracket failure over decades of daily use.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT & FACTORY DETAILS
+       ========================================================================== -->
+  <footer class="spatial-footer" id="contact">
+    <div class="wrap" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; margin-bottom: 40px;">
+      <div>
+        <img src="/logo.png" alt="Aventa Enterprise" width="220" style="margin-bottom: 16px;">
+        <p style="color: var(--muted); max-width: 460px; line-height: 1.6; font-size: 14.5px;">
+          Direct manufacturer supply of luxury stainless steel bathroom hardware. Trusted by architects, luxury homeowners, interior studios, and wholesale stockists across India.
+        </p>
+        <div style="margin-top: 24px; color: var(--ink); font-size: 14.5px;">
+          <strong>Factory Location:</strong><br>
+          Rajkot, Gujarat - 360 002.
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px; justify-content: center;">
+        <div style="font-size: 13px; text-transform: uppercase; color: var(--brass); letter-spacing: 0.12em; font-weight: 600;">
+          Direct Factory Contact
+        </div>
+        <div style="display: flex; gap: 20px; font-size: 15px;">
+          <a href="tel:+919737247396" style="color: var(--ink); text-decoration: underline;">+91 97372 47396</a>
+          <a href="tel:+919313909504" style="color: var(--ink); text-decoration: underline;">+91 93139 09504</a>
+        </div>
+        <div style="color: var(--muted); font-size: 14px;">
+          Email: <a href="mailto:aventaenterprise101@gmail.com" style="color: var(--ink);">aventaenterprise101@gmail.com</a>
+        </div>
+        <div style="margin-top: 10px;">
+          <a href="https://wa.me/919737247396" class="btn sm" target="_blank">
+            Chat on WhatsApp (+91 97372 47396)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap" style="border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted);">
+      <div>
+        © 2026 Aventa Enterprise · Rajkot, Gujarat - 360 002. All rights reserved.
+      </div>
+      <div>
+        <a href="/" target="_blank" style="color: var(--brass); text-decoration: underline;">Open Website 1 (Classic Theme) ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <a class="spatial-wa-float" href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20am%20browsing%20your%203D%20Spatial%20Showroom%20and%20want%20to%20enquire." target="_blank">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <!-- Product Details 3D Zoom Modal -->
+  <div class="spatial-modal-overlay" id="spatial-product-modal">
+    <div class="spatial-modal-box">
+      <button class="modal-close-btn" onclick="closeSpatialModal()">&times;</button>
+      <div id="spatial-modal-body">
+        <!-- Injected via spatial-catalog.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="spatial-3d.js"></script>
+  <script src="spatial-catalog.js"></script>
+</body>
+</html>

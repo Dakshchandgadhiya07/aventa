@@ -1,0 +1,21 @@
+{
+  "name": "aventa-enterprise",
+  "version": "1.0.0",
+  "description": "Aventa Enterprise - Luxury Bathroom Accessories Full-Stack Application (React, Node, Express)",
+  "private": true,
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "cmd /c npm --prefix client run dev",
+    "build": "cmd /c npm --prefix client run build",
+    "start": "node server/server.js"
+  },
+  "keywords": [
+    "aventa",
+    "bathroom-accessories",
+    "react",
+    "node",
+    "express"
+  ],
+  "author": "Aventa Enterprise",
+  "license": "ISC"
+}

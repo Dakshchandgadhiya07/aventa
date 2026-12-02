@@ -1,0 +1,2622 @@
+[
+  {
+    "id": "rachnam-06-1",
+    "name": "Towel Rack 24”",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-06",
+    "defaultImage": "/images/products/r_TOWEL_RACK_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 3674,
+    "maxMrp": 4843,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_TOWEL_RACK_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_TOWEL_RACK_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_TOWEL_RACK_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_TOWEL_RACK_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-04-2",
+    "name": "Towel Rod 24”",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-04",
+    "defaultImage": "/images/products/r_TOWEL_ROD_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 1172,
+    "maxMrp": 1564,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_TOWEL_ROD_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_TOWEL_ROD_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_TOWEL_ROD_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_TOWEL_ROD_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-08-3",
+    "name": "Soap Dish + Tooth Brush Holder",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-08",
+    "defaultImage": "/images/products/r_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_EDIT.webp",
+    "objectPosition": "50% 90%",
+    "note": null,
+    "startingMrp": 1419,
+    "maxMrp": 1961,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-07-4",
+    "name": "Double Soap Dish",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-07",
+    "defaultImage": "/images/products/r_DOUBLE_SOAP_DISH_EDIT.webp",
+    "objectPosition": "70% 50%",
+    "note": null,
+    "startingMrp": 1177,
+    "maxMrp": 1719,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_DOUBLE_SOAP_DISH_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_DOUBLE_SOAP_DISH_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_DOUBLE_SOAP_DISH_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_DOUBLE_SOAP_DISH_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-02-5",
+    "name": "Tooth Brush Holder",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-02",
+    "defaultImage": "/images/products/r_GLASS_TOOTH_BRUSH_HOLDER_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 910,
+    "maxMrp": 1187,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_GLASS_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_GLASS_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_GLASS_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_GLASS_TOOTH_BRUSH_HOLDER_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-03-6",
+    "name": "Napkin Ring",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-03",
+    "defaultImage": "/images/products/r_NAPKIN_STAND_EDIT.webp",
+    "objectPosition": "56% 50%",
+    "note": null,
+    "startingMrp": 678,
+    "maxMrp": 896,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_NAPKIN_STAND_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_NAPKIN_STAND_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_NAPKIN_STAND_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_NAPKIN_STAND_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-10-7",
+    "name": "Liquid Soap Dispenser",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-10",
+    "defaultImage": "/images/products/r_LIQUID_DISPENSER_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 1080,
+    "maxMrp": 1356,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_LIQUID_DISPENSER_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_LIQUID_DISPENSER_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_LIQUID_DISPENSER_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_LIQUID_DISPENSER_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-01-8",
+    "name": "Single Soap Dish",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-01",
+    "defaultImage": "/images/products/r_SINGLE_SOAP_DISH_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 654,
+    "maxMrp": 930,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_SINGLE_SOAP_DISH_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_SINGLE_SOAP_DISH_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_SINGLE_SOAP_DISH_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_SINGLE_SOAP_DISH_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-05-9",
+    "name": "Robe Hook",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-05",
+    "defaultImage": "/images/products/r_ROOB_HOOK_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 518,
+    "maxMrp": 663,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_ROOB_HOOK_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_ROOB_HOOK_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_ROOB_HOOK_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_ROOB_HOOK_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rachnam-09-10",
+    "name": "Toilet Paper Holder",
+    "collectionId": "rachnam",
+    "collectionName": "Rachnam",
+    "material": "SS 304",
+    "baseCode": "RCH-09",
+    "defaultImage": "/images/products/r_TOILET_PAPER_HOLDER_RUBBY_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 1022,
+    "maxMrp": 1671,
+    "variants": [
+      {
+        "finishCode": "BG",
+        "finishName": "PVD Brush Gold",
+        "finishColor": "#c8a971",
+        "image": "/images/products/r_TOILET_PAPER_HOLDER_RUBBY_EDIT.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/r_TOILET_PAPER_HOLDER_RUBBY_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/r_TOILET_PAPER_HOLDER_RUBBY_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/r_TOILET_PAPER_HOLDER_RUBBY_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-01-1",
+    "name": "Single Soap Dish",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-01",
+    "defaultImage": "/images/products/s_SINGLE__SOAP_DISH.webp",
+    "objectPosition": "76% 50%",
+    "note": null,
+    "startingMrp": 465,
+    "maxMrp": 765,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_SINGLE__SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_SINGLE__SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_SINGLE__SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_SINGLE__SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-02-2",
+    "name": "Tooth Brush Holder",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-02",
+    "defaultImage": "/images/products/s_TOOTHBRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 659,
+    "maxMrp": 1080,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_TOOTHBRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-03-3",
+    "name": "Napkin Ring",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-03",
+    "defaultImage": "/images/products/s_NEPKIN_STAND.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 504,
+    "maxMrp": 848,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_NEPKIN_STAND.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_NEPKIN_STAND.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_NEPKIN_STAND.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_NEPKIN_STAND.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-04-4",
+    "name": "Towel Rod 24”",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-04",
+    "defaultImage": "/images/products/s_TOWEL_ROD_.webp",
+    "objectPosition": "74% 50%",
+    "note": null,
+    "startingMrp": 848,
+    "maxMrp": 1245,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-20-5",
+    "name": "Towel Rod 18”",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-20",
+    "defaultImage": "/images/products/s_TOWEL_ROD_.webp",
+    "objectPosition": "74% 50%",
+    "note": "Photo shows the 24” rod",
+    "startingMrp": 790,
+    "maxMrp": 1175,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_TOWEL_ROD_.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-05-6",
+    "name": "Robe Hook",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-05",
+    "defaultImage": "/images/products/s_HOOK.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 339,
+    "maxMrp": 421,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_HOOK.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_HOOK.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_HOOK.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_HOOK.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-06-7",
+    "name": "Towel Rack 24”",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-06",
+    "defaultImage": "/images/products/s_TOWEL_RACK_.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 2505,
+    "maxMrp": 3591,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_TOWEL_RACK_.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_TOWEL_RACK_.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_TOWEL_RACK_.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_TOWEL_RACK_.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-07-8",
+    "name": "Double Soap Dish",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-07",
+    "defaultImage": "/images/products/s_DOUBLE_SOAP_DISH.webp",
+    "objectPosition": "88% 50%",
+    "note": null,
+    "startingMrp": 838,
+    "maxMrp": 1424,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_DOUBLE_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_DOUBLE_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_DOUBLE_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_DOUBLE_SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-08-9",
+    "name": "Soap Dish + Tooth Brush Holder",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-08",
+    "defaultImage": "/images/products/s_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "89% 50%",
+    "note": null,
+    "startingMrp": 1017,
+    "maxMrp": 1724,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-09-10",
+    "name": "Toilet Paper Holder",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-09",
+    "defaultImage": "/images/products/s_TOILET_PAPER_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 799,
+    "maxMrp": 1453,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_TOILET_PAPER_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_TOILET_PAPER_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_TOILET_PAPER_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_TOILET_PAPER_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-10-11",
+    "name": "Liquid Soap Dispenser",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-10",
+    "defaultImage": "/images/products/s_LIQUID_DISPANSAR_NOVA_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 644,
+    "maxMrp": 799,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_LIQUID_DISPANSAR_NOVA_EDIT.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_LIQUID_DISPANSAR_NOVA_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_LIQUID_DISPANSAR_NOVA_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_LIQUID_DISPANSAR_NOVA_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-11-12",
+    "name": "Glass Soap Dish",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-11",
+    "defaultImage": "/images/products/s_GLASS_SOAP_DISH.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 509,
+    "maxMrp": 663,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_GLASS_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_GLASS_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_GLASS_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_GLASS_SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-12-13",
+    "name": "Glass Tooth Brush Holder",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-12",
+    "defaultImage": "/images/products/s_GLASS_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 509,
+    "maxMrp": 663,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-14-14",
+    "name": "Glass Double Soap Dish",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-14",
+    "defaultImage": "/images/products/s_DOUBLE_GLASS_SOAP_DISH.webp",
+    "objectPosition": "88% 50%",
+    "note": null,
+    "startingMrp": 949,
+    "maxMrp": 1201,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_DOUBLE_GLASS_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_DOUBLE_GLASS_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_DOUBLE_GLASS_SOAP_DISH.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_DOUBLE_GLASS_SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-15-15",
+    "name": "Glass Soap Dish + Tooth Brush Holder",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-15",
+    "defaultImage": "/images/products/s_GLASS_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "88% 50%",
+    "note": null,
+    "startingMrp": 949,
+    "maxMrp": 1201,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_GLASS_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_GLASS_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_GLASS_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_GLASS_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "smarnam-17-16",
+    "name": "Glass Liquid Dispenser + Tooth Brush Holder",
+    "collectionId": "smarnam",
+    "collectionName": "Smarnam",
+    "material": "SS 304 + J4",
+    "baseCode": "SMR-17",
+    "defaultImage": "/images/products/s_GLASS_TOOTH_BRUSH_WITH_LIQUID_DISPENSAR_EDIT.webp",
+    "objectPosition": "87% 50%",
+    "note": null,
+    "startingMrp": 1080,
+    "maxMrp": 1337,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_WITH_LIQUID_DISPENSAR_EDIT.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_WITH_LIQUID_DISPENSAR_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_WITH_LIQUID_DISPENSAR_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/s_GLASS_TOOTH_BRUSH_WITH_LIQUID_DISPENSAR_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-01-1",
+    "name": "Single Soap Dish",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-01",
+    "defaultImage": "/images/products/t_SINGAL_SOAP_DISH.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 470,
+    "maxMrp": 746,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_SINGLE_SOAP_DISH_ANTIQUE.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_SINGLE_SOAP_DISH_GLOD.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_SATIN.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_BLACK.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_SINGLE_SOAP_DISH_CHROME.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-02-2",
+    "name": "Tooth Brush Holder",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-02",
+    "defaultImage": "/images/products/t_GLASS_TOOTHBRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 741,
+    "maxMrp": 1017,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_GLASS_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_GLASS_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_GLASS_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_GLASS_TOOTHBRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_GLASS_TOOTHBRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-03-3",
+    "name": "Napkin Ring",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-03",
+    "defaultImage": "/images/products/t_NAPKIN_RING.webp",
+    "objectPosition": "40% 50%",
+    "note": null,
+    "startingMrp": 591,
+    "maxMrp": 944,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_NAPKIN_RING.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_NAPKIN_RING.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_NAPKIN_RING.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_NAPKIN_RING.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_NAPKIN_RING.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-04-4",
+    "name": "Towel Rod 24”",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-04",
+    "defaultImage": "/images/products/t_TOWEL_ROD.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 852,
+    "maxMrp": 1230,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-20-5",
+    "name": "Towel Rod 18”",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-20",
+    "defaultImage": "/images/products/t_TOWEL_ROD.webp",
+    "objectPosition": "50% 50%",
+    "note": "Photo shows the 24” rod",
+    "startingMrp": 795,
+    "maxMrp": 1160,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_TOWEL_ROD.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-05-6",
+    "name": "Robe Hook",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-05",
+    "defaultImage": "/images/products/t_ROB_HOOK.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 344,
+    "maxMrp": 446,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_ROB_HOOK.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_ROB_HOOK.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_ROB_HOOK.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_ROB_HOOK.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_ROB_HOOK.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-06-7",
+    "name": "Towel Rack 24”",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-06",
+    "defaultImage": "/images/products/t_TOWEL_RACK.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 2672,
+    "maxMrp": 3758,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_TOWEL_RACK.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_TOWEL_RACK.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_TOWEL_RACK.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_TOWEL_RACK.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_TOWEL_RACK.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-07-8",
+    "name": "Double Soap Dish",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-07",
+    "defaultImage": "/images/products/t_DOUBLE_SOAP_DISH_1.webp",
+    "objectPosition": "31% 50%",
+    "note": null,
+    "startingMrp": 799,
+    "maxMrp": 1337,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_DOUBLE_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_DOUBLE_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_DOUBLE_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_DOUBLE_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_DOUBLE_SOAP_DISH_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-08-9",
+    "name": "Soap Dish + Tooth Brush Holder",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-08",
+    "defaultImage": "/images/products/t_SOAP_DISH_WITH_BRUSH_HOLDER.webp",
+    "objectPosition": "31% 50%",
+    "note": null,
+    "startingMrp": 1056,
+    "maxMrp": 1589,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_SOAP_DISH_WITH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_SOAP_DISH_WITH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_SOAP_DISH_WITH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_SOAP_DISH_WITH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_SOAP_DISH_WITH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-09-10",
+    "name": "Toilet Paper Holder",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-09",
+    "defaultImage": "/images/products/t_TOILET_PAPER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 823,
+    "maxMrp": 1467,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_TOILET_PAPER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_TOILET_PAPER.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_TOILET_PAPER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_TOILET_PAPER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_TOILET_PAPER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "satyam-10-11",
+    "name": "Liquid Soap Dispenser",
+    "collectionId": "satyam",
+    "collectionName": "Satyam",
+    "material": "SS 304 + J4",
+    "baseCode": "SAT-10",
+    "defaultImage": "/images/products/t_LIQUID_SOAP_DISPENSER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 910,
+    "maxMrp": 1187,
+    "variants": [
+      {
+        "finishCode": "AQ",
+        "finishName": "Antique",
+        "finishColor": "#8d7a3f",
+        "image": "/images/products/t_LIQUID_SOAP_DISPENSER.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "image": "/images/products/t_LIQUID_SOAP_DISPENSER.webp"
+      },
+      {
+        "finishCode": "ST",
+        "finishName": "Satin",
+        "finishColor": "#c9c6bf",
+        "image": "/images/products/t_LIQUID_SOAP_DISPENSER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/t_LIQUID_SOAP_DISPENSER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/t_LIQUID_SOAP_DISPENSER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-01-1",
+    "name": "Single Soap Dish",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-01",
+    "defaultImage": "/images/products/d_SINGAL_SOAP_DISH_1.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 484,
+    "maxMrp": 760,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_SINGAL_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_SINGAL_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_SINGAL_SOAP_DISH_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-02-2",
+    "name": "Tooth Brush Holder",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-02",
+    "defaultImage": "/images/products/d_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 678,
+    "maxMrp": 1075,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_TOOTH_BRUSH_HOLDER.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-03-3",
+    "name": "Napkin Ring",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-03",
+    "defaultImage": "/images/products/d_NAPKIN_STAND.webp",
+    "objectPosition": "4% 50%",
+    "note": null,
+    "startingMrp": 567,
+    "maxMrp": 775,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_NAPKIN_STAND.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_NAPKIN_STAND.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_NAPKIN_STAND.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-04-4",
+    "name": "Towel Rod 24”",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-04",
+    "defaultImage": "/images/products/d_TOWEL_ROD_1.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 828,
+    "maxMrp": 1216,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_TOWEL_ROD_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_TOWEL_ROD_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_TOWEL_ROD_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-20-5",
+    "name": "Towel Rod 18”",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-20",
+    "defaultImage": "/images/products/d_TOWEL_ROD_1.webp",
+    "objectPosition": "50% 50%",
+    "note": "Photo shows the 24” rod",
+    "startingMrp": 781,
+    "maxMrp": 1155,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_TOWEL_ROD_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_TOWEL_ROD_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_TOWEL_ROD_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-05-6",
+    "name": "Robe Hook",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-05",
+    "defaultImage": "/images/products/d_HOOK_1.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 446,
+    "maxMrp": 586,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_HOOK_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_HOOK_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_HOOK_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-06-7",
+    "name": "Towel Rack 24”",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-06",
+    "defaultImage": "/images/products/d_TOWEL_RACK_1.webp",
+    "objectPosition": "41% 50%",
+    "note": null,
+    "startingMrp": 2672,
+    "maxMrp": 3758,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_TOWEL_RACK_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_TOWEL_RACK_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_TOWEL_RACK_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-07-8",
+    "name": "Double Soap Dish",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-07",
+    "defaultImage": "/images/products/d_DOUBLE_SOAP_DISH_ffcdcb.webp",
+    "objectPosition": "0% 50%",
+    "note": null,
+    "startingMrp": 814,
+    "maxMrp": 1356,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_DOUBLE_SOAP_DISH_ffcdcb.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_DOUBLE_SOAP_DISH_ffcdcb.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_DOUBLE_SOAP_DISH_ffcdcb.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-08-9",
+    "name": "Soap Dish + Tooth Brush Holder",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-08",
+    "defaultImage": "/images/products/d_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_1.webp",
+    "objectPosition": "3% 50%",
+    "note": null,
+    "startingMrp": 993,
+    "maxMrp": 1647,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-09-10",
+    "name": "Toilet Paper Holder",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-09",
+    "defaultImage": "/images/products/d_TOILET_PAPER_HOLDER_OLIVE_EDIT.webp",
+    "objectPosition": "7% 50%",
+    "note": null,
+    "startingMrp": 843,
+    "maxMrp": 1487,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_TOILET_PAPER_HOLDER_OLIVE_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_TOILET_PAPER_HOLDER_OLIVE_EDIT.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_TOILET_PAPER_HOLDER_OLIVE_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-10-11",
+    "name": "Liquid Soap Dispenser",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-10",
+    "defaultImage": "/images/products/d_LIQUID_DISPENSAR.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 644,
+    "maxMrp": 814,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_LIQUID_DISPENSAR.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_LIQUID_DISPENSAR.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_LIQUID_DISPENSAR.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-11-12",
+    "name": "Glass Soap Dish",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-11",
+    "defaultImage": "/images/products/d_GLASS_SOAP_DISH_1.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 509,
+    "maxMrp": 678,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_GLASS_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_GLASS_SOAP_DISH_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_GLASS_SOAP_DISH_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "divyam-12-13",
+    "name": "Glass Tooth Brush Holder",
+    "collectionId": "divyam",
+    "collectionName": "Divyam",
+    "material": "SS 304 + J4",
+    "baseCode": "DIV-12",
+    "defaultImage": "/images/products/d_GLASS_TOOTH_BRUSH_HOLDER_1.webp",
+    "objectPosition": "50% 50%",
+    "note": null,
+    "startingMrp": 509,
+    "maxMrp": 678,
+    "variants": [
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "image": "/images/products/d_GLASS_TOOTH_BRUSH_HOLDER_1.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "image": "/images/products/d_GLASS_TOOTH_BRUSH_HOLDER_1.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "image": "/images/products/d_GLASS_TOOTH_BRUSH_HOLDER_1.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-01-1",
+    "name": "Single Soap Dish",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-01",
+    "defaultImage": "/images/products/niram_SOAP_DISH.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 380,
+    "maxMrp": 380,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-01",
+        "mrp": 380,
+        "image": "/images/products/niram_SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-02-2",
+    "name": "Tooth Brush Holder",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-02",
+    "defaultImage": "/images/products/niram_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 480,
+    "maxMrp": 480,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-02",
+        "mrp": 480,
+        "image": "/images/products/niram_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-03-3",
+    "name": "Napkin Stand",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-03",
+    "defaultImage": "/images/products/niram_NAPKIN_STAND.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 420,
+    "maxMrp": 420,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-03",
+        "mrp": 420,
+        "image": "/images/products/niram_NAPKIN_STAND.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-04-4",
+    "name": "Towel Rod 24”",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-04",
+    "defaultImage": "/images/products/niram_TOWEL_ROD_.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 620,
+    "maxMrp": 620,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-04",
+        "mrp": 620,
+        "image": "/images/products/niram_TOWEL_ROD_.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-05-5",
+    "name": "Robe Hook",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-05",
+    "defaultImage": "/images/products/niram_HOOK.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 280,
+    "maxMrp": 280,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-05",
+        "mrp": 280,
+        "image": "/images/products/niram_HOOK.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-06-6",
+    "name": "Towel Rack 24”",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-06",
+    "defaultImage": "/images/products/niram_TOWEL_RACK__INTERACTIVE_LIGHTMIX.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 1850,
+    "maxMrp": 1850,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-06",
+        "mrp": 1850,
+        "image": "/images/products/niram_TOWEL_RACK__INTERACTIVE_LIGHTMIX.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-07-7",
+    "name": "Double Soap Dish",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-07",
+    "defaultImage": "/images/products/niram_DOUBLE_SOAP_DISH.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 650,
+    "maxMrp": 650,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-07",
+        "mrp": 650,
+        "image": "/images/products/niram_DOUBLE_SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "niram-08-8",
+    "name": "Soap Dish + Tooth Brush Holder",
+    "collectionId": "niram",
+    "collectionName": "Niram",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "NIR-08",
+    "defaultImage": "/images/products/niram_SOPA_DISH_WITH_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": "Standard high-durability Chrome finish",
+    "startingMrp": 780,
+    "maxMrp": 780,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "NIR-C-08",
+        "mrp": 780,
+        "image": "/images/products/niram_SOPA_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-01-1",
+    "name": "Single Soap Dish",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-01",
+    "defaultImage": "/images/products/antim_SINGLE_SOAP_DISH_.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 340,
+    "maxMrp": 340,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-01",
+        "mrp": 340,
+        "image": "/images/products/antim_SINGLE_SOAP_DISH_.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-02-2",
+    "name": "Tooth Brush Holder",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-02",
+    "defaultImage": "/images/products/antim_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 440,
+    "maxMrp": 440,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-02",
+        "mrp": 440,
+        "image": "/images/products/antim_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-10-3",
+    "name": "Liquid Dispenser",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-10",
+    "defaultImage": "/images/products/antim_LIQUID_DISPENSAR.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 520,
+    "maxMrp": 520,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-10",
+        "mrp": 520,
+        "image": "/images/products/antim_LIQUID_DISPENSAR.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-07-4",
+    "name": "Double Soap Dish",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-07",
+    "defaultImage": "/images/products/antim_DOUBLE_SOAP_DISH.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 580,
+    "maxMrp": 580,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-07",
+        "mrp": 580,
+        "image": "/images/products/antim_DOUBLE_SOAP_DISH.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-08-5",
+    "name": "Soap Dish + Tooth Brush Holder",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-08",
+    "defaultImage": "/images/products/antim_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 690,
+    "maxMrp": 690,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-08",
+        "mrp": 690,
+        "image": "/images/products/antim_SOAP_DISH_WITH_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-11-6",
+    "name": "Soap Dish + Liquid Dispenser",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-11",
+    "defaultImage": "/images/products/antim_SOAP_DISH_WITH_LIQUID_DISPENSAR.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 850,
+    "maxMrp": 850,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-11",
+        "mrp": 850,
+        "image": "/images/products/antim_SOAP_DISH_WITH_LIQUID_DISPENSAR.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "antim-12-7",
+    "name": "Double Soap with Tooth Brush Holder",
+    "collectionId": "antim",
+    "collectionName": "Antim",
+    "material": "SS 202 High-Tensile Steel",
+    "baseCode": "ANT-12",
+    "defaultImage": "/images/products/antim_DOUBLE_SOAP_WITH_TOOTH_BRUSH_HOLDER.webp",
+    "objectPosition": "50% 50%",
+    "note": "Economical commercial grade series",
+    "startingMrp": 980,
+    "maxMrp": 980,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror Finish",
+        "finishColor": "#d5d8dc",
+        "code": "ANT-C-12",
+        "mrp": 980,
+        "image": "/images/products/antim_DOUBLE_SOAP_WITH_TOOTH_BRUSH_HOLDER.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-5408-1",
+    "name": "Designer Grab Bar 18” Heavy",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-5408",
+    "defaultImage": "/images/products/comm_MULTI_COLLECTION_VZ_5408_GRAB_BAR_REVISE_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Heavy-duty SS 304 grab bar with textured anti-slip grip for safety",
+    "startingMrp": 1250,
+    "maxMrp": 1687,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-5408-C",
+        "mrp": 1250,
+        "image": "/images/products/comm_MULTI_COLLECTION_VZ_5408_GRAB_BAR_REVISE_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "code": "VZ-5408-ZB",
+        "mrp": 1490,
+        "image": "/images/products/comm_MULTI_COLLECTION_VZ_5410_HOOK_WITH_NEPKIN_BLACK.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-5406-2",
+    "name": "Multi Rod Towel Bar (3 in 1)",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-5406",
+    "defaultImage": "/images/products/comm_MULTI_COLLECTION_VZ_5406_MULTI_ROD_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Triple tiered space-saving swivel bar",
+    "startingMrp": 1450,
+    "maxMrp": 1957,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome Mirror",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-5406-C",
+        "mrp": 1450,
+        "image": "/images/products/comm_MULTI_COLLECTION_VZ_5406_MULTI_ROD_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-01-3",
+    "name": "Glass Corner Shelf 8mm Toughened",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-01",
+    "defaultImage": "/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM_BLACK.webp",
+    "objectPosition": "50% 50%",
+    "note": "8mm beveled edge toughened glass with solid brass mounting brackets",
+    "startingMrp": 890,
+    "maxMrp": 1201,
+    "variants": [
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "code": "VZ-01-ZB",
+        "mrp": 1050,
+        "image": "/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM_BLACK.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "code": "VZ-01-G",
+        "mrp": 1190,
+        "image": "/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM_GOLDEN.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "code": "VZ-01-RG",
+        "mrp": 1190,
+        "image": "/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM_ROSEGOLD.webp"
+      },
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-01-C",
+        "mrp": 890,
+        "image": "/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM.JPG.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-03-4",
+    "name": "Glass Shelf 8mm Toughened 18”",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-03",
+    "defaultImage": "/images/products/comm_GLASS_SHELF_VZ_03_GLASS_SELF_8MM_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Linear 8mm tempered glass shelf with stainless steel railing",
+    "startingMrp": 990,
+    "maxMrp": 1336,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-03-C",
+        "mrp": 990,
+        "image": "/images/products/comm_GLASS_SHELF_VZ_03_GLASS_SELF_8MM_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "code": "VZ-03-ZB",
+        "mrp": 1150,
+        "image": "/images/products/comm_GLASS_SHELF_VZ_03_GLASS_SELF_8MM_BLACK.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "code": "VZ-03-G",
+        "mrp": 1290,
+        "image": "/images/products/comm_GLASS_SHELF_VZ_03_GLASS_SELF_8MM_GOLD.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "code": "VZ-03-RG",
+        "mrp": 1290,
+        "image": "/images/products/comm_GLASS_SHELF_VZ_03_GLASS_SELF_8MM_ROSE_GOLD.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-5409-5",
+    "name": "4-in-1 Multipurpose Khuti Strip",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-5409",
+    "defaultImage": "/images/products/comm_MULTI_COLLECTION_VZ_5409_4_IN_1_KHOOTI_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Solid heavy plate with 4 heavy-duty robe hooks",
+    "startingMrp": 780,
+    "maxMrp": 1053,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-5409-C",
+        "mrp": 780,
+        "image": "/images/products/comm_MULTI_COLLECTION_VZ_5409_4_IN_1_KHOOTI_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-5201-6",
+    "name": "Round Folding Towel Rack 24”",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-5201",
+    "defaultImage": "/images/products/comm_TOWEL_RACK_COLLECTION_VZ_5201_ROUND_FOLDING_RACK_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Dual-function folding upper rack with lower hanging rod",
+    "startingMrp": 2450,
+    "maxMrp": 3307,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-5201-C",
+        "mrp": 2450,
+        "image": "/images/products/comm_TOWEL_RACK_COLLECTION_VZ_5201_ROUND_FOLDING_RACK_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-60-7",
+    "name": "Designer Square Robe Khuti",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-60",
+    "defaultImage": "/images/products/comm_KHUTI_COLLECTION_VZ_60_SQUARE_KHUTI_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Architectural minimalist square hook in 4 finishes",
+    "startingMrp": 390,
+    "maxMrp": 526,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-60-C",
+        "mrp": 390,
+        "image": "/images/products/comm_KHUTI_COLLECTION_VZ_60_SQUARE_KHUTI_EDIT.webp"
+      },
+      {
+        "finishCode": "ZB",
+        "finishName": "Jet Black",
+        "finishColor": "#1b1b1d",
+        "code": "VZ-60-ZB",
+        "mrp": 450,
+        "image": "/images/products/comm_KHUTI_COLLECTION_VZ_60_SQUARE_KHUTI_BLACK.webp"
+      },
+      {
+        "finishCode": "G",
+        "finishName": "PVD Gold",
+        "finishColor": "#d1b15e",
+        "code": "VZ-60-G",
+        "mrp": 520,
+        "image": "/images/products/comm_KHUTI_COLLECTION_VZ_60_SQUARE_KHUTI_GOLD.webp"
+      },
+      {
+        "finishCode": "RG",
+        "finishName": "PVD Rose Gold",
+        "finishColor": "#c98a7b",
+        "code": "VZ-60-RG",
+        "mrp": 520,
+        "image": "/images/products/comm_KHUTI_COLLECTION_VZ_60_SQUARE_KHUTI_ROSE_GOLD.webp"
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": "commercial-vz-80-8",
+    "name": "Stainless Steel Toilet Brush & Holder",
+    "collectionId": "commercial",
+    "collectionName": "Commercial & Specialty",
+    "material": "SS 304 / Toughened Glass",
+    "baseCode": "VZ-80",
+    "defaultImage": "/images/products/comm_TOILET_BRUSH_HOLDER_VZ_80_EDIT.webp",
+    "objectPosition": "50% 50%",
+    "note": "Wall mounted cylindrical canister with replaceable brush head",
+    "startingMrp": 1150,
+    "maxMrp": 1552,
+    "variants": [
+      {
+        "finishCode": "C",
+        "finishName": "Chrome",
+        "finishColor": "#d5d8dc",
+        "code": "VZ-80-C",
+        "mrp": 1150,
+        "image": "/images/products/comm_TOILET_BRUSH_HOLDER_VZ_80_EDIT.webp"
+      }
+    ],
+    "inStock": true
+  }
+]

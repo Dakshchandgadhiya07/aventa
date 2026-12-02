@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aventa Enterprise · White Architectural Luxury Edition · Premium Stainless Steel Bathroom Accessories & Fittings, Manufactured in Rajkot, Gujarat.">
+  <title>Aventa Enterprise · Architectural White Luxury Edition</title>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Architectural White Theme CSS -->
+  <link rel="stylesheet" href="white-theme.css">
+
+  <style>
+    /* In-page styling polish for maximum contrast & crisp presentation */
+    .compare-bar {
+      background: linear-gradient(90deg, #15161a 0%, #20222a 50%, #15161a 100%);
+      border-bottom: 1px solid rgba(163, 122, 54, 0.35);
+      color: #ffffff;
+      padding: 11px 24px;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 75;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+    }
+    .compare-bar a.switch-link {
+      background: linear-gradient(135deg, #a87e3a 0%, #8c6527 100%);
+      color: #ffffff;
+      padding: 5px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 2px 8px rgba(163, 122, 54, 0.3);
+      transition: all 0.2s ease;
+    }
+    .compare-bar a.switch-link:hover {
+      background: linear-gradient(135deg, #ba8d43 0%, #9e742e 100%);
+      transform: translateY(-1px);
+    }
+    header.main-header {
+      top: 43px; /* Offset for comparison bar */
+    }
+    .active-cat-banner {
+      background: linear-gradient(135deg, #fffcf7 0%, #f6f0e4 100%);
+      border: 1px solid rgba(163, 122, 54, 0.3);
+      border-radius: 14px;
+      padding: 12px 22px;
+      margin-bottom: 24px;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      box-shadow: 0 4px 12px rgba(163, 122, 54, 0.06);
+    }
+    .hero-badges-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(163, 122, 54, 0.16);
+    }
+    .hero-badge-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      background: linear-gradient(135deg, #ffffff 0%, #faf6ef 100%);
+      border: 1px solid rgba(163, 122, 54, 0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      box-shadow: 0 2px 6px rgba(163, 122, 54, 0.05);
+    }
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--champagne-500);
+      box-shadow: 0 0 0 2px rgba(163, 122, 54, 0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Side-by-Side Comparison Announcement Bar -->
+  <aside class="compare-bar" role="region" aria-label="Edition notice">
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <span style="background: linear-gradient(135deg, #a87e3a 0%, #8c6527 100%); color: #fff; font-size: 10.5px; font-weight: 700; text-transform: uppercase; padding: 3px 10px; border-radius: 6px; letter-spacing: 0.14em; border: 1px solid rgba(255,255,255,0.2);">Architectural White Preview</span>
+      <span style="color: #e5e6ec;"><strong>Curated Alabaster & Imperial Brass</strong> — Studio pedestals engineered to accentuate product sheen & finish.</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <span style="color: #9da0ac; font-size: 12px;">Original website remains intact in Tab 1.</span>
+      <a href="/" target="_blank" class="switch-link">Open Original (Dark Theme) ↗</a>
+    </div>
+  </aside>
+
+  <!-- Sticky Luxury Navigation Bar -->
+  <header class="main-header">
+    <div class="wrap bar">
+      <div class="brand-logo-wrap">
+        <a href="#top" aria-label="Aventa Enterprise Home" style="display: flex; align-items: center;">
+          <img 
+            src="/logo-dark.png" 
+            srcset="/logo-dark.png 1x, /logo-dark@2x.png 2x" 
+            alt="Aventa Enterprise Logo" 
+            height="48"
+            style="height: 48px; width: auto; object-fit: contain; display: block;"
+          />
+        </a>
+        <span class="theme-pill-tag">White Luxury Edition</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#collections">Collections</a>
+        <a href="#categories-showcase">Categories</a>
+        <a href="#products">Product Catalog</a>
+        <a href="#commercial">Commercial</a>
+        <a href="#dealers">Dealers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <button type="button" class="btn ghost sm" data-action="open-dealer-modal">
+          <span>B2B Wholesale</span>
+        </button>
+        <a 
+          href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20have%20an%20enquiry%20regarding%20your%20bathroom%20fittings." 
+          class="btn sm" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.874.887 2.796.887 3.182 0 5.767-2.587 5.767-5.766.001-3.181-2.585-5.774-5.767-5.774zm3.393 8.358c-.147.415-.852.798-1.189.85-.337.05-.776.08-2.226-.523-1.854-.772-3.047-2.656-3.14-2.779-.093-.124-.754-.997-.754-1.902 0-.906.477-1.35.646-1.534.17-.185.37-.231.493-.231.123 0 .247 0 .354.006.115.006.27-.044.423.324.155.369.531 1.292.577 1.385.046.092.077.2.015.324-.061.123-.092.2-.185.308-.092.108-.194.241-.277.324-.093.092-.19.192-.082.377.108.185.479.79 1.028 1.28.709.632 1.307.828 1.492.92.185.093.293.078.4-.046.108-.123.462-.538.585-.723.123-.185.246-.154.415-.092.169.061 1.077.508 1.262.6.185.093.308.139.354.216.046.077.046.446-.101.861z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Continuous 3.5s 3D Perspective Carousel -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <!-- Left Column: Value Proposition -->
+      <div>
+        <p class="eyebrow">
+          <span>Aventa Enterprise · Rajkot</span>
+        </p>
+        <h1>Born from contrast, designed for harmony.</h1>
+        <p class="lead" style="margin: 18px 0 28px; max-width: 520px;">
+          Premium bathroom accessories in stainless steel, in finishes from PVD gold to jet black. See the range, discover luxury finishes, and enquire for pricing in one tap.
+        </p>
+        
+        <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 28px;">
+          <a href="#collections" class="btn">
+            <span>Explore Collections</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <button type="button" class="btn ghost" data-action="open-dealer-modal">
+            <span>Dealer Wholesale</span>
+          </button>
+        </div>
+
+        <div class="hero-badges-row">
+          <div class="hero-badge-item">
+            <span class="hero-badge-dot"></span>
+            <span>SS 304 Grade Stainless Steel</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-dot"></span>
+            <span>PVD Vacuum Multi-Coating</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-dot"></span>
+            <span>Direct Rajkot Dispatch</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Stage Carousel -->
+      <div class="stage">
+        <div class="stage-frame" id="hero-stage-frame">
+          <!-- Slide Container -->
+          <div id="carousel-slide-container" style="position: absolute; inset: 0;"></div>
+
+          <!-- Slide Tag Overlay -->
+          <div class="carousel-overlay-tag">
+            <div id="carousel-tag-title" style="font-size: 15px; font-weight: 700; color: var(--ink);">Rachnam Collection</div>
+            <div id="carousel-tag-finish" style="font-size: 12px; color: var(--brass-dark); font-weight: 500;">PVD Rose Gold · SS 304 Towel Rack</div>
+          </div>
+
+          <!-- Prev & Next Chevron Controls -->
+          <button type="button" class="carousel-nav-btn prev" id="carousel-prev" aria-label="Previous Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-nav-btn next" id="carousel-next" aria-label="Next Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+
+          <!-- Slide Dots -->
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Overview Section -->
+  <section id="collections" class="alt-bg">
+    <div class="wrap">
+      <p class="eyebrow">Design Heritage</p>
+      <h2>Our collections</h2>
+      <p class="sub" style="max-width: 640px;">
+        Six accessory collections, from heavy PVD-finish sets to value stainless steel. Direct supply from our Rajkot manufacturing facility.
+      </p>
+
+      <!-- Collections Grid -->
+      <div class="cols-grid" id="collections-grid">
+        <!-- Rendered dynamically by white-app.js -->
+      </div>
+
+      <!-- PRODUCT CATEGORIES AVAILABLE SHOWCASE -->
+      <div class="category-showcase-section" id="categories-showcase">
+        <div>
+          <p class="eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+            <span>Functional Directory · Rajkot Manufacturing</span>
+          </p>
+          <h2 style="margin: 4px 0 12px;">Product Categories Available</h2>
+          <p class="sub" style="max-width: 680px;">
+            Six specialized bathroom fixture categories precision-engineered in high-grade stainless steel and 8mm toughened glass. Select any category card to view matching models and enquire directly for factory pricing.
+          </p>
+        </div>
+
+        <!-- Quick Filter Ribbon -->
+        <div class="cat-filter-ribbon" id="category-ribbon" role="tablist" aria-label="Category tabs">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Category Matrix Cards Grid -->
+        <div class="category-matrix-grid" id="category-matrix-grid">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Product Catalog Section (Hero Showcase) -->
+  <section id="products">
+    <div class="wrap">
+      <!-- Dynamic Collection Header -->
+      <div id="catalog-dynamic-header">
+        <p class="eyebrow">Aventa Comprehensive Portfolio</p>
+        <h2>All Aventa Accessories</h2>
+        <p class="sub" style="max-width: 680px;">
+          Precision stainless steel and toughened glass fixtures across all designer collections. Pick a finish to see its code and enquire on WhatsApp.
+        </p>
+      </div>
+
+      <!-- Collection Selector Tabs -->
+      <div class="tabs-wrap" id="catalog-tabs" role="group" aria-label="Collections filter">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Active Category Filter Banner -->
+      <div id="active-category-banner" class="active-cat-banner">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Search & Filter Row -->
+      <div class="catalog-search-row">
+        <div style="position: relative; flex: 1; min-width: 260px;">
+          <svg style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted);" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input 
+            type="text" 
+            id="catalog-search-input" 
+            placeholder="Search by product name, code or finish..." 
+            style="width: 100%;"
+          />
+        </div>
+
+        <select id="catalog-finish-filter" aria-label="Filter by finish">
+          <option value="">All Finishes</option>
+          <option value="Rose Gold">PVD Rose Gold</option>
+          <option value="Gold">PVD Gold / Brush Gold</option>
+          <option value="Black">Jet Black</option>
+          <option value="Chrome">Mirror Chrome / SS</option>
+        </select>
+
+        <select id="catalog-cat-dropdown" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="towel-hardware">Towel Racks & Multi-Bars</option>
+          <option value="glass-shelves">Glass Shelves & Corner Racks</option>
+          <option value="soap-dispensers">Soap Dishes & Dispensers</option>
+          <option value="toothbrush-holders">Toothbrush & Tumbler Holders</option>
+          <option value="robe-hooks">Robe Hooks & 4-in-1 Khuti</option>
+          <option value="commercial-hygiene">Commercial & Safety Fixtures</option>
+        </select>
+
+        <span id="catalog-count-badge" style="font-size: 13px; color: var(--muted); font-weight: 600; padding: 6px 12px; background: var(--bg2); border-radius: 999px; border: 1px solid var(--line);">
+          73 products
+        </span>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered dynamically by white-app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial & Specialty Hardware Section -->
+  <section id="commercial" class="commercial-section">
+    <div class="wrap">
+      <div style="max-width: 680px; margin-bottom: 36px;">
+        <p class="eyebrow">Projects & Hospitality</p>
+        <h2>Commercial & Specialty Hardware</h2>
+        <p class="sub">
+          Engineered for high-traffic environments, luxury residential developments, and commercial hospitality spaces.
+        </p>
+      </div>
+
+      <div class="commercial-grid">
+        <!-- Card 1 -->
+        <div class="comm-card">
+          <div class="comm-img-box">
+            <img src="/images/products/comm_MULTI_COLLECTION_VZ_5408_GRAB_BAR_REVISE_EDIT.webp" alt="Heavy-Duty Grab Bars" loading="lazy" />
+          </div>
+          <h3 style="font-size: 21px;">Heavy-Duty Grab Bars</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6; flex: 1;">
+            Architectural 18” & 24” grab bars in SS 304 with knurled non-slip grip, engineered to withstand over 150 kg loading for elderly and accessible bathrooms.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid var(--line);">
+            <span style="font-size: 12px; font-family: monospace; color: var(--brass-dark); font-weight: 600;">Ref: VZ-5408</span>
+            <a href="#products" class="btn ghost sm" style="padding: 4px 12px; font-size: 12px;">View Range</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="comm-card">
+          <div class="comm-img-box">
+            <img src="/images/products/comm_MULTI_COLLECTION_VZ_5406_MULTI_ROD_EDIT.webp" alt="Multi-Rod & 3-in-1 Swivels" loading="lazy" />
+          </div>
+          <h3 style="font-size: 21px;">Multi-Rod & 3-in-1 Swivels</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6; flex: 1;">
+            Space-maximizing multi-tier towel rods and folding racks ideal for master bathrooms and boutique hotel suites.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid var(--line);">
+            <span style="font-size: 12px; font-family: monospace; color: var(--brass-dark); font-weight: 600;">Ref: VZ-5406</span>
+            <a href="#products" class="btn ghost sm" style="padding: 4px 12px; font-size: 12px;">View Range</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="comm-card">
+          <div class="comm-img-box">
+            <img src="/images/products/comm_GLASS_CORNER_VZ_01_GLASS_CORNER_8MM_GOLDEN.webp" alt="8mm Toughened Glass Corners" loading="lazy" />
+          </div>
+          <h3 style="font-size: 21px;">8mm Toughened Glass Corners</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6; flex: 1;">
+            Precision bevel-edged 8mm tempered safety glass with heavy brass wall clamps in Black, Gold, Rose Gold & Chrome.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid var(--line);">
+            <span style="font-size: 12px; font-family: monospace; color: var(--brass-dark); font-weight: 600;">Ref: VZ-01</span>
+            <a href="#products" class="btn ghost sm" style="padding: 4px 12px; font-size: 12px;">View Range</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="comm-card">
+          <div class="comm-img-box">
+            <img src="/images/products/comm_KHUTI_COLLECTION_VZ_60_SQUARE_KHUTI_GOLD.webp" alt="Architectural Robe Khutis" loading="lazy" />
+          </div>
+          <h3 style="font-size: 21px;">Architectural Robe Khutis</h3>
+          <p style="color: var(--muted); font-size: 14px; line-height: 1.6; flex: 1;">
+            Solid CNC machined square hooks and 4-in-1 heavy strips that combine modern aesthetics with rugged durability.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid var(--line);">
+            <span style="font-size: 12px; font-family: monospace; color: var(--brass-dark); font-weight: 600;">Ref: VZ-60</span>
+            <a href="#products" class="btn ghost sm" style="padding: 4px 12px; font-size: 12px;">View Range</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dealers & Wholesale Section -->
+  <section id="dealers">
+    <div class="wrap">
+      <div class="dealer-box">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: center;">
+          <div>
+            <p class="eyebrow">B2B Partnerships</p>
+            <h2 style="font-size: clamp(28px, 4vw, 42px); margin-bottom: 14px;">Dealers & Wholesale</h2>
+            <p class="sub" style="font-size: 16.5px; margin-bottom: 24px;">
+              Stocking bathroom hardware? Ask for the dealer price list and bulk terms. We reply promptly on WhatsApp or email.
+            </p>
+
+            <div style="display: grid; gap: 14px; margin-bottom: 32px;">
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                <span style="font-size: 14.5px;">High dealer margins with consistent stock availability</span>
+              </div>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                <span style="font-size: 14.5px;">Direct factory dispatch to transport hubs across India</span>
+              </div>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                <span style="font-size: 14.5px;">Printed dealer catalogs & luxury sample boards provided</span>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+              <a 
+                class="btn" 
+                href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%27m%20a%20dealer%20and%20would%20like%20the%20dealer%20price%20list." 
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.874.887 2.796.887 3.182 0 5.767-2.587 5.767-5.766.001-3.181-2.585-5.774-5.767-5.774zm3.393 8.358c-.147.415-.852.798-1.189.85-.337.05-.776.08-2.226-.523-1.854-.772-3.047-2.656-3.14-2.779-.093-.124-.754-.997-.754-1.902 0-.906.477-1.35.646-1.534.17-.185.37-.231.493-.231.123 0 .247 0 .354.006.115.006.27-.044.423.324.155.369.531 1.292.577 1.385.046.092.077.2.015.324-.061.123-.092.2-.185.308-.092.108-.194.241-.277.324-.093.092-.19.192-.082.377.108.185.479.79 1.028 1.28.709.632 1.307.828 1.492.92.185.093.293.078.4-.046.108-.123.462-.538.585-.723.123-.185.246-.154.415-.092.169.061 1.077.508 1.262.6.185.093.308.139.354.216.046.077.046.446-.101.861z"/></svg>
+                <span>Request Dealer Prices</span>
+              </a>
+              <a class="btn ghost" href="mailto:aventaenterprise101@gmail.com?subject=Dealer%20enquiry">
+                <span>Email Us</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Request Card -->
+          <div style="background: #ffffff; border: 1px solid var(--line-strong); border-radius: 18px; padding: 28px; box-shadow: 0 8px 24px rgba(0,0,0,0.04);">
+            <h3 style="font-size: 20px; margin-bottom: 16px;">Request Wholesale Price List</h3>
+            <form id="dealer-quick-form" style="display: grid; gap: 14px;">
+              <div>
+                <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">Business / Firm Name *</label>
+                <input type="text" id="dq-biz" required placeholder="e.g. Royal Sanitary" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+              </div>
+              <div>
+                <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">Contact Person *</label>
+                <input type="text" id="dq-person" required placeholder="e.g. Suresh Bhai" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+              </div>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                <div>
+                  <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">Phone / WhatsApp *</label>
+                  <input type="tel" id="dq-phone" required placeholder="e.g. 98765 43210" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+                </div>
+                <div>
+                  <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">City / State *</label>
+                  <input type="text" id="dq-city" required placeholder="e.g. Rajkot, Gujarat" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+                </div>
+              </div>
+              <button type="submit" class="btn" style="width: 100%; margin-top: 6px;">
+                <span>Send Dealer Request</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Aventa Section -->
+  <section id="about">
+    <div class="wrap two-cols">
+      <div>
+        <p class="eyebrow">Crafted in Rajkot</p>
+        <h2>About Aventa</h2>
+        <p class="sub" style="margin: 14px 0 20px; font-size: 16.5px;">
+          Aventa Enterprise makes bathroom accessories under its own brand, Aventa. Homeowners, contractors, interior designers, and dealers across India can order directly from us.
+        </p>
+        <p class="sub" style="margin-bottom: 28px;">
+          Prefer to see the products first? Meet us at our manufacturing unit or request our sample collection box.
+        </p>
+
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a 
+            class="btn" 
+            href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20would%20like%20to%20visit%20your%20manufacturing%20unit%20in%20Rajkot." 
+            target="_blank" 
+            rel="noopener noreferrer"
+          >
+            Visit Our Factory
+          </a>
+          <a class="btn ghost" href="#contact">Contact Us</a>
+        </div>
+      </div>
+
+      <div>
+        <ul class="feature-list">
+          <li>
+            <strong style="font-size: 18px; color: var(--ink); display: block; margin-bottom: 2px;">Own Brand, Own Manufacturing</strong>
+            <span class="sub" style="font-size: 14px;">Enquire directly with the maker in Rajkot. No middle distributors or inflated catalog commissions.</span>
+          </li>
+          <li>
+            <strong style="font-size: 18px; color: var(--ink); display: block; margin-bottom: 2px;">Delivery Across India</strong>
+            <span class="sub" style="font-size: 14px;">Tell us your city and quantity. We dispatch via verified transport networks with safe bubble-foam packaging.</span>
+          </li>
+          <li>
+            <strong style="font-size: 18px; color: var(--ink); display: block; margin-bottom: 2px;">Finishes to Match Your Design</strong>
+            <span class="sub" style="font-size: 14px;">PVD Brush Gold, PVD Rose Gold, Jet Black, Satin & Chrome. Perfect harmony for any bathroom architecture.</span>
+          </li>
+          <li>
+            <strong style="font-size: 18px; color: var(--ink); display: block; margin-bottom: 2px;">SS 304 Grade Quality Guarantee</strong>
+            <span class="sub" style="font-size: 14px;">Engineered with genuine Austenitic stainless steel alloy providing supreme rust resistance in humid bath zones.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="alt-bg">
+    <div class="wrap two-cols">
+      <!-- Contact Info with exact user-requested address -->
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Contact us</h2>
+        
+        <address style="font-style: normal; color: var(--ink); font-size: 16px; line-height: 1.7; margin: 20px 0;">
+          <div style="display: flex; gap: 10px; align-items: flex-start;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2" style="margin-top: 4px; flex-shrink: 0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div>
+              <strong>Aventa Enterprise</strong><br />
+              Rajkot, Gujarat - 360 002.
+            </div>
+          </div>
+        </address>
+
+        <ul style="list-style: none; display: grid; gap: 14px; margin-top: 24px;">
+          <li style="display: flex; align-items: center; gap: 12px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <a href="tel:+919737247396" style="color: var(--ink); text-decoration: underline;">+91 97372 47396</a>
+              <span>·</span>
+              <a href="tel:+919313909504" style="color: var(--ink); text-decoration: underline;">+91 93139 09504</a>
+            </div>
+          </li>
+
+          <li style="display: flex; align-items: center; gap: 12px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <a href="mailto:aventaenterprise101@gmail.com" style="color: var(--ink); text-decoration: underline;">
+              aventaenterprise101@gmail.com
+            </a>
+          </li>
+
+          <li style="display: flex; align-items: center; gap: 12px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <a href="https://www.aventabath.com" target="_blank" rel="noopener noreferrer" style="color: var(--ink);">
+              www.aventabath.com
+            </a>
+          </li>
+        </ul>
+
+        <div style="margin-top: 32px;">
+          <a 
+            class="btn" 
+            href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20have%20an%20enquiry%20regarding%20your%20bathroom%20fittings." 
+            target="_blank" 
+            rel="noopener noreferrer"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.874.887 2.796.887 3.182 0 5.767-2.587 5.767-5.766.001-3.181-2.585-5.774-5.767-5.774zm3.393 8.358c-.147.415-.852.798-1.189.85-.337.05-.776.08-2.226-.523-1.854-.772-3.047-2.656-3.14-2.779-.093-.124-.754-.997-.754-1.902 0-.906.477-1.35.646-1.534.17-.185.37-.231.493-.231.123 0 .247 0 .354.006.115.006.27-.044.423.324.155.369.531 1.292.577 1.385.046.092.077.2.015.324-.061.123-.092.2-.185.308-.092.108-.194.241-.277.324-.093.092-.19.192-.082.377.108.185.479.79 1.028 1.28.709.632 1.307.828 1.492.92.185.093.293.078.4-.046.108-.123.462-.538.585-.723.123-.185.246-.154.415-.092.169.061 1.077.508 1.262.6.185.093.308.139.354.216.046.077.046.446-.101.861z"/></svg>
+            <span>Direct WhatsApp Chat</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div style="background: #ffffff; border: 1px solid var(--line-strong); border-radius: 20px; padding: 32px; box-shadow: 0 10px 30px rgba(0,0,0,0.04);">
+        <h3 style="font-size: 22px; margin-bottom: 8px;">Direct Factory Message</h3>
+        <p style="color: var(--muted); font-size: 14px; margin-bottom: 20px;">
+          Send your project inquiry or requirement details directly to our production sales team.
+        </p>
+
+        <form id="general-contact-form" style="display: grid; gap: 14px;">
+          <div>
+            <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">Your Name *</label>
+            <input type="text" id="cf-name" required placeholder="e.g. Ramesh Patel" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div>
+              <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">City / State *</label>
+              <input type="text" id="cf-city" required placeholder="e.g. Ahmedabad, Gujarat" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+            </div>
+            <div>
+              <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">Phone / WhatsApp *</label>
+              <input type="tel" id="cf-phone" required placeholder="e.g. +91 98765 43210" style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px;">
+            </div>
+          </div>
+          <div>
+            <label style="font-size: 12.5px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 4px;">Requirement / Message</label>
+            <textarea id="cf-message" rows="3" placeholder="Tell us which collection, models or finishes you are looking for..." style="width: 100%; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line-strong); font-size: 14px; resize: none;"></textarea>
+          </div>
+          <button type="submit" class="btn" style="width: 100%; margin-top: 6px;">
+            <span>Send Inquiry on WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="wrap" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <img 
+          src="/logo-dark.png" 
+          srcset="/logo-dark.png 1x, /logo-dark@2x.png 2x" 
+          alt="Aventa Enterprise" 
+          height="38" 
+          style="height: 38px; width: auto; object-fit: contain; display: block;"
+        />
+        <div>
+          <strong style="color: var(--ink); font-size: 15px; display: block;">Aventa Enterprise</strong>
+          <span>Rajkot, Gujarat - 360 002.</span>
+        </div>
+      </div>
+
+      <div style="font-size: 13px; color: var(--muted);">
+        © 2026 Aventa Enterprise. Architectural White Luxury Edition. All rights reserved.
+      </div>
+
+      <div>
+        <a href="#top" style="color: var(--brass-dark); font-weight: 600; font-size: 13.5px; display: inline-flex; align-items: center; gap: 4px;">
+          <span>Back to Top ↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a 
+    class="floating-wa" 
+    href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20have%20an%20enquiry%20regarding%20your%20bathroom%20fittings." 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    aria-label="Enquire on WhatsApp"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.874.887 2.796.887 3.182 0 5.767-2.587 5.767-5.766.001-3.181-2.585-5.774-5.767-5.774zm3.393 8.358c-.147.415-.852.798-1.189.85-.337.05-.776.08-2.226-.523-1.854-.772-3.047-2.656-3.14-2.779-.093-.124-.754-.997-.754-1.902 0-.906.477-1.35.646-1.534.17-.185.37-.231.493-.231.123 0 .247 0 .354.006.115.006.27-.044.423.324.155.369.531 1.292.577 1.385.046.092.077.2.015.324-.061.123-.092.2-.185.308-.092.108-.194.241-.277.324-.093.092-.19.192-.082.377.108.185.479.79 1.028 1.28.709.632 1.307.828 1.492.92.185.093.293.078.4-.046.108-.123.462-.538.585-.723.123-.185.246-.154.415-.092.169.061 1.077.508 1.262.6.185.093.308.139.354.216.046.077.046.446-.101.861z"/></svg>
+    <span>Chat with Factory</span>
+  </a>
+
+  <!-- Product Detail Modal Overlay -->
+  <div id="product-modal-overlay" class="modal-overlay" role="dialog" aria-modal="true">
+    <div id="product-modal-box" class="modal-box">
+      <!-- Rendered dynamically -->
+    </div>
+  </div>
+
+  <!-- Dealer Application Modal Overlay -->
+  <div id="dealer-modal-overlay" class="modal-overlay" role="dialog" aria-modal="true">
+    <div id="dealer-modal-box" class="modal-box">
+      <!-- Rendered dynamically -->
+    </div>
+  </div>
+
+  <!-- Application Data & Scripts -->
+  <script src="white-data.js"></script>
+  <script src="white-app.js"></script>
+</body>
+</html>

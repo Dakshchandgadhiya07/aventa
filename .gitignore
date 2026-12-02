@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production build output (rebuild with: npm run build)
+client/dist/
+
+# Environment variables & logs
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+
+# Raw source assets & temporary workspace files (excluded to keep repository lightweight)
+AVENTA/
+Aventa Final Logo Folder/
+collection_heroes/
+extracted_p5/
+scratch/
+page_*.png
+page5_index.png
+screenshot*.png

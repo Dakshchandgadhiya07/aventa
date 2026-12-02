@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventa 3D Spatial Showroom · Interactive WebGL Concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tween.js/18.6.4/tween.umd.js"></script>
+
+  <style>
+    :root {
+      --bg: #16171a;
+      --surface: rgba(28, 29, 34, 0.75);
+      --surface-border: rgba(255, 255, 255, 0.12);
+      --brass: #cdb07a;
+      --brass-hover: #dec089;
+      --ink: #f5f2eb;
+      --muted: #a3a19b;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+    }
+
+    #webgl-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    /* Ambient Spatial Fog Grid */
+    .spatial-grid-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: 
+        radial-gradient(circle at 50% 40%, rgba(205, 176, 122, 0.08) 0%, transparent 60%),
+        radial-gradient(circle at 80% 80%, rgba(20, 21, 24, 0.9) 0%, #111215 100%);
+      pointer-events: none;
+    }
+
+    /* Top Navigation HUD */
+    header.hud-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 36px;
+      pointer-events: none;
+    }
+
+    .brand-hud {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      pointer-events: auto;
+    }
+
+    .brand-hud img {
+      height: 38px;
+      width: auto;
+      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.5));
+    }
+
+    .concept-tag {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--brass);
+      border: 1px solid rgba(205, 176, 122, 0.4);
+      background: rgba(205, 176, 122, 0.1);
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hud-actions {
+      display: flex;
+      gap: 12px;
+      pointer-events: auto;
+    }
+
+    .hud-btn {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      backdrop-filter: blur(12px);
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hud-btn:hover {
+      border-color: var(--brass);
+      color: var(--brass);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+    }
+
+    .hud-btn.active {
+      background: var(--brass);
+      color: #151618;
+      font-weight: 600;
+      border-color: var(--brass);
+    }
+
+    /* Left Specs Overlay Card */
+    .specs-card {
+      position: absolute;
+      top: 110px;
+      left: 36px;
+      z-index: 10;
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 20px;
+      padding: 26px 28px;
+      width: 320px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      animation: slideInLeft 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .specs-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--brass);
+      font-weight: 600;
+    }
+
+    .specs-title {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 6px 0 4px;
+      color: #fff;
+    }
+
+    .specs-code {
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13px;
+    }
+
+    .spec-row span:first-child {
+      color: var(--muted);
+    }
+
+    .spec-row span:last-child {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* Finish Selector Deck (Bottom Center) */
+    .finish-deck {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 999px;
+      padding: 10px 18px;
+      backdrop-filter: blur(16px);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+    }
+
+    .finish-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-right: 6px;
+      font-weight: 600;
+    }
+
+    .finish-swatch {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .finish-swatch::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    .finish-swatch:hover {
+      transform: scale(1.15);
+    }
+
+    .finish-swatch.active::after {
+      border-color: var(--brass);
+    }
+
+    /* Right Interactive Controls Card */
+    .controls-hud {
+      position: absolute;
+      right: 36px;
+      bottom: 36px;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cta-wa {
+      background: #25d366;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.3);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .cta-wa:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(37, 211, 102, 0.45);
+    }
+
+    /* Helper Hint */
+    .interaction-hint {
+      position: absolute;
+      bottom: 96px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 5;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.7;
+    }
+
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @media (max-width: 900px) {
+      .specs-card { display: none; }
+      header.hud-top { padding: 18px 20px; }
+      .finish-deck { bottom: 20px; padding: 8px 14px; }
+      .controls-hud { right: 20px; bottom: 84px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="spatial-grid-bg"></div>
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- Top HUD -->
+  <header class="hud-top">
+    <div class="brand-hud">
+      <img src="/logo.png" alt="Aventa Enterprise">
+      <span class="concept-tag">3D Spatial Showroom Concept</span>
+    </div>
+    <div class="hud-actions">
+      <button class="hud-btn" id="btn-explode" onclick="toggleExplode()">
+        <span id="explode-text">Explode Assembly</span>
+      </button>
+      <button class="hud-btn active" id="btn-spin" onclick="toggleAutoSpin()">
+        Auto-Rotate
+      </button>
+      <button class="hud-btn" id="btn-reset" onclick="resetView()">
+        Reset View
+      </button>
+    </div>
+  </header>
+
+  <!-- Left Product Specs Overlay -->
+  <div class="specs-card">
+    <p class="specs-eyebrow">Interactive 3D Configurator</p>
+    <h1 class="specs-title">Rachnam 24” Towel Rack</h1>
+    <span class="specs-code">MODEL: RCH-06 · SS 304 GRADE</span>
+    
+    <div class="spec-row">
+      <span>Active Finish:</span>
+      <span id="spec-finish-name" style="color: var(--brass)">PVD Rose Gold</span>
+    </div>
+    <div class="spec-row">
+      <span>Material:</span>
+      <span>Austenitic SS 304 Alloy</span>
+    </div>
+    <div class="spec-row">
+      <span>Coating:</span>
+      <span>Multi-Layer Vacuum PVD</span>
+    </div>
+    <div class="spec-row">
+      <span>Load Capacity:</span>
+      <span>45 kg Tested</span>
+    </div>
+    <div class="spec-row">
+      <span>Manufacturing:</span>
+      <span>Rajkot, Gujarat - 360 002</span>
+    </div>
+    <div class="spec-row">
+      <span>Price:</span>
+      <span style="color: var(--brass); font-weight: 600;">On WhatsApp Enquiry</span>
+    </div>
+  </div>
+
+  <!-- Hint -->
+  <div class="interaction-hint">
+    <span>✦ Drag to rotate 360° · Scroll to zoom · Click swatches to morph finishes ✦</span>
+  </div>
+
+  <!-- Finish Swatches Deck -->
+  <div class="finish-deck">
+    <span class="finish-label">PVD Finish:</span>
+    <button 
+      class="finish-swatch active" 
+      style="background: linear-gradient(135deg, #e8a598 0%, #b86b5d 100%);"
+      title="PVD Rose Gold"
+      onclick="setFinish('rosegold', this)"
+    ></button>
+    <button 
+      class="finish-swatch" 
+      style="background: linear-gradient(135deg, #e0be75 0%, #a88432 100%);"
+      title="PVD Brush Gold"
+      onclick="setFinish('gold', this)"
+    ></button>
+    <button 
+      class="finish-swatch" 
+      style="background: linear-gradient(135deg, #323338 0%, #111214 100%);"
+      title="Jet Black"
+      onclick="setFinish('black', this)"
+    ></button>
+    <button 
+      class="finish-swatch" 
+      style="background: linear-gradient(135deg, #f0f2f5 0%, #9ca0a6 100%);"
+      title="Mirror Chrome"
+      onclick="setFinish('chrome', this)"
+    ></button>
+    <button 
+      class="finish-swatch" 
+      style="background: linear-gradient(135deg, #c5c9cf 0%, #767a80 100%);"
+      title="Satin Stainless Steel"
+      onclick="setFinish('satin', this)"
+    ></button>
+  </div>
+
+  <!-- Right Floating Action -->
+  <div class="controls-hud">
+    <a 
+      class="cta-wa" 
+      id="wa-cta"
+      href="https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20tested%20the%203D%20Showroom%20and%20want%20to%20enquire%20about%20the%20Rachnam%20Towel%20Rack%20in%20PVD%20Rose%20Gold." 
+      target="_blank"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      <span>Enquire on WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    // --- THREE.JS SCENE SETUP ---
+    const canvas = document.getElementById('webgl-canvas');
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x16171a, 0.05);
+
+    const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 1000);
+    camera.position.set(0, 2.5, 7.5);
+
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.25;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.06;
+    controls.maxDistance = 14;
+    controls.minDistance = 3;
+    controls.maxPolarAngle = Math.PI / 2 + 0.1; // Don't go too far below floor
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 1.2;
+
+    // --- PROCEDURAL ENVIRONMENT & LIGHTING ---
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+    scene.add(ambientLight);
+
+    // Warm Key Spotlight
+    const spotLight = new THREE.SpotLight(0xfff5ea, 4.2);
+    spotLight.position.set(5, 8, 5);
+    spotLight.angle = Math.PI / 5;
+    spotLight.penumbra = 0.8;
+    spotLight.castShadow = true;
+    spotLight.shadow.mapSize.width = 2048;
+    spotLight.shadow.mapSize.height = 2048;
+    scene.add(spotLight);
+
+    // Brass Rim Light (Counter-angle)
+    const rimLight = new THREE.PointLight(0xcdb07a, 3.5, 12);
+    rimLight.position.set(-6, 3, -4);
+    scene.add(rimLight);
+
+    // Soft Fill Light
+    const fillLight = new THREE.DirectionalLight(0xdde5ed, 1.2);
+    fillLight.position.set(0, 4, 6);
+    scene.add(fillLight);
+
+    // Reflective Studio Floor Grid
+    const floorGeo = new THREE.PlaneGeometry(30, 30);
+    const floorMat = new THREE.MeshStandardMaterial({
+      color: 0x121316,
+      roughness: 0.35,
+      metalness: 0.6
+    });
+    const floor = new THREE.Mesh(floorGeo, floorMat);
+    floor.rotation.x = -Math.PI / 2;
+    floor.position.y = -1.8;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    // Subtle Pedestal Ring
+    const ringGeo = new THREE.RingGeometry(2.8, 2.85, 64);
+    const ringMat = new THREE.MeshBasicMaterial({ color: 0xcdb07a, side: THREE.DoubleSide, transparent: true, opacity: 0.3 });
+    const ring = new THREE.Mesh(ringGeo, ringMat);
+    ring.rotation.x = -Math.PI / 2;
+    ring.position.y = -1.79;
+    scene.add(ring);
+
+    // --- PROCEDURAL HIGH-END 3D TOWEL RACK ASSEMBLY ---
+    const rackGroup = new THREE.Group();
+    scene.add(rackGroup);
+
+    // Material definitions for real-time morphing
+    const finishPresets = {
+      rosegold: {
+        name: "PVD Rose Gold",
+        color: 0xd68574,
+        metalness: 0.95,
+        roughness: 0.18,
+        clearcoat: 0.6,
+        clearcoatRoughness: 0.15
+      },
+      gold: {
+        name: "PVD Brush Gold",
+        color: 0xd9b35b,
+        metalness: 0.94,
+        roughness: 0.28,
+        clearcoat: 0.4,
+        clearcoatRoughness: 0.2
+      },
+      black: {
+        name: "Jet Black PVD",
+        color: 0x1d1e21,
+        metalness: 0.88,
+        roughness: 0.45,
+        clearcoat: 0.2,
+        clearcoatRoughness: 0.3
+      },
+      chrome: {
+        name: "Mirror Chrome",
+        color: 0xf5f7fa,
+        metalness: 0.98,
+        roughness: 0.08,
+        clearcoat: 0.9,
+        clearcoatRoughness: 0.05
+      },
+      satin: {
+        name: "Satin Stainless Steel",
+        color: 0xc4c7cc,
+        metalness: 0.92,
+        roughness: 0.38,
+        clearcoat: 0.3,
+        clearcoatRoughness: 0.2
+      }
+    };
+
+    let activeFinishKey = 'rosegold';
+    const mainMaterial = new THREE.MeshPhysicalMaterial(finishPresets.rosegold);
+
+    // Assembly Sub-groups for Exploded View Animation
+    const wallMountsGroup = new THREE.Group();
+    const sideBracketsGroup = new THREE.Group();
+    const rodsGroup = new THREE.Group();
+    const lowerBarGroup = new THREE.Group();
+
+    rackGroup.add(wallMountsGroup);
+    rackGroup.add(sideBracketsGroup);
+    rackGroup.add(rodsGroup);
+    rackGroup.add(lowerBarGroup);
+
+    // 1. Wall Mount Flanges (Left & Right)
+    const flangeGeo = new THREE.CylinderGeometry(0.28, 0.32, 0.12, 32);
+    const leftFlange = new THREE.Mesh(flangeGeo, mainMaterial);
+    leftFlange.rotation.x = Math.PI / 2;
+    leftFlange.position.set(-2.0, 0, -1.0);
+    leftFlange.castShadow = true;
+    wallMountsGroup.add(leftFlange);
+
+    const rightFlange = leftFlange.clone();
+    rightFlange.position.set(2.0, 0, -1.0);
+    wallMountsGroup.add(rightFlange);
+
+    // 2. Side Frame Arm Tubes (Left & Right)
+    const armGeo = new THREE.CylinderGeometry(0.08, 0.08, 1.2, 24);
+    const leftArm = new THREE.Mesh(armGeo, mainMaterial);
+    leftArm.rotation.x = Math.PI / 2;
+    leftArm.position.set(-2.0, 0, -0.4);
+    leftArm.castShadow = true;
+    sideBracketsGroup.add(leftArm);
+
+    const rightArm = leftArm.clone();
+    rightArm.position.set(2.0, 0, -0.4);
+    sideBracketsGroup.add(rightArm);
+
+    // Front connector bar
+    const frontBarGeo = new THREE.CylinderGeometry(0.09, 0.09, 4.08, 32);
+    const frontBar = new THREE.Mesh(frontBarGeo, mainMaterial);
+    frontBar.rotation.z = Math.PI / 2;
+    frontBar.position.set(0, 0, 0.2);
+    frontBar.castShadow = true;
+    sideBracketsGroup.add(frontBar);
+
+    // 3. Four Upper Rack Rods (Towel Shelf)
+    const rackRodGeo = new THREE.CylinderGeometry(0.055, 0.055, 3.96, 32);
+    for (let i = 0; i < 4; i++) {
+      const rod = new THREE.Mesh(rackRodGeo, mainMaterial);
+      rod.rotation.z = Math.PI / 2;
+      rod.position.set(0, 0.04, -0.75 + (i * 0.24));
+      rod.castShadow = true;
+      rodsGroup.add(rod);
+    }
+
+    // 4. Lower Hanging Rod (for hanging wet towels)
+    const dropArmGeo = new THREE.CylinderGeometry(0.065, 0.065, 0.45, 24);
+    const leftDrop = new THREE.Mesh(dropArmGeo, mainMaterial);
+    leftDrop.position.set(-1.85, -0.28, 0.0);
+    lowerBarGroup.add(leftDrop);
+
+    const rightDrop = leftDrop.clone();
+    rightDrop.position.set(1.85, -0.28, 0.0);
+    lowerBarGroup.add(rightDrop);
+
+    const lowerBarGeo = new THREE.CylinderGeometry(0.075, 0.075, 3.8, 32);
+    const lowerBar = new THREE.Mesh(lowerBarGeo, mainMaterial);
+    lowerBar.rotation.z = Math.PI / 2;
+    lowerBar.position.set(0, -0.48, 0.0);
+    lowerBar.castShadow = true;
+    lowerBarGroup.add(lowerBar);
+
+    // Center rack in the frame
+    rackGroup.position.set(0, 0.4, 0);
+
+    // --- INTERACTIVE ACTIONS & ANIMATIONS ---
+    let isExploded = false;
+
+    function toggleExplode() {
+      isExploded = !isExploded;
+      document.getElementById('explode-text').innerText = isExploded ? "Assemble Rack" : "Explode Assembly";
+      document.getElementById('btn-explode').classList.toggle('active', isExploded);
+
+      const targetWallMountZ = isExploded ? -1.8 : 0;
+      const targetSideBracketsX = isExploded ? 0.6 : 0;
+      const targetRodsY = isExploded ? 0.8 : 0;
+      const targetLowerBarY = isExploded ? -0.8 : 0;
+
+      new TWEEN.Tween(wallMountsGroup.position)
+        .to({ z: targetWallMountZ }, 900)
+        .easing(TWEEN.Easing.Cubic.Out)
+        .start();
+
+      new TWEEN.Tween(rodsGroup.position)
+        .to({ y: targetRodsY }, 900)
+        .easing(TWEEN.Easing.Cubic.Out)
+        .start();
+
+      new TWEEN.Tween(lowerBarGroup.position)
+        .to({ y: targetLowerBarY }, 900)
+        .easing(TWEEN.Easing.Cubic.Out)
+        .start();
+    }
+
+    function toggleAutoSpin() {
+      controls.autoRotate = !controls.autoRotate;
+      document.getElementById('btn-spin').classList.toggle('active', controls.autoRotate);
+    }
+
+    function resetView() {
+      new TWEEN.Tween(camera.position)
+        .to({ x: 0, y: 2.5, z: 7.5 }, 1000)
+        .easing(TWEEN.Easing.Cubic.Out)
+        .start();
+      controls.target.set(0, 0, 0);
+    }
+
+    function setFinish(key, btnElem) {
+      activeFinishKey = key;
+      const preset = finishPresets[key];
+      if (!preset) return;
+
+      // Update swatch active state
+      document.querySelectorAll('.finish-swatch').forEach(s => s.classList.remove('active'));
+      if (btnElem) btnElem.classList.add('active');
+
+      // Update Specs text
+      document.getElementById('spec-finish-name').innerText = preset.name;
+      
+      // Update WhatsApp link
+      const waLink = `https://wa.me/919737247396?text=${encodeURIComponent(`Hello Aventa, I customized the 3D Showroom and want to enquire about the Rachnam Towel Rack in ${preset.name}.`)}`;
+      document.getElementById('wa-cta').href = waLink;
+
+      // Animate material color morph
+      const startColor = mainMaterial.color.clone();
+      const endColor = new THREE.Color(preset.color);
+
+      new TWEEN.Tween({ t: 0 })
+        .to({ t: 1 }, 600)
+        .easing(TWEEN.Easing.Quadratic.Out)
+        .onUpdate(({ t }) => {
+          mainMaterial.color.lerpColors(startColor, endColor, t);
+          mainMaterial.metalness = THREE.MathUtils.lerp(mainMaterial.metalness, preset.metalness, t);
+          mainMaterial.roughness = THREE.MathUtils.lerp(mainMaterial.roughness, preset.roughness, t);
+          mainMaterial.clearcoat = THREE.MathUtils.lerp(mainMaterial.clearcoat, preset.clearcoat, t);
+        })
+        .start();
+    }
+
+    // --- ANIMATION LOOP ---
+    function animate(time) {
+      requestAnimationFrame(animate);
+      TWEEN.update();
+      controls.update();
+
+      // Gentle floating levitation
+      const lev = Math.sin(time * 0.0015) * 0.05;
+      rackGroup.position.y = 0.4 + lev;
+
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Window resize handling
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  </script>
+</body>
+</html>

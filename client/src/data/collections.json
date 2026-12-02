@@ -1,0 +1,202 @@
+[
+  {
+    "id": "rachnam",
+    "name": "Rachnam",
+    "hindiName": "रचनम",
+    "material": "SS 304 Grade Stainless Steel",
+    "prefix": "RCH",
+    "description": "Premium SS 304 accessories engineered for modern luxury. Featuring superior corrosion resistance, high tensile strength, and refined silhouettes.",
+    "badge": "Active Collection",
+    "finishes": [
+      {
+        "code": "BG",
+        "name": "PVD Brush Gold",
+        "color": "#c8a971"
+      },
+      {
+        "code": "RG",
+        "name": "PVD Rose Gold",
+        "color": "#c98a7b"
+      },
+      {
+        "code": "ZB",
+        "name": "Jet Black",
+        "color": "#1b1b1d"
+      },
+      {
+        "code": "C",
+        "name": "Chrome",
+        "color": "#d5d8dc"
+      }
+    ],
+    "heroImage": "/images/hero/rachnam-hero.webp",
+    "finishesSummary": "PVD Brush Gold / PVD Rose Gold / Jet Black / Chrome"
+  },
+  {
+    "id": "smarnam",
+    "name": "Smarnam",
+    "hindiName": "स्मरणम",
+    "material": "SS 304 + J4 Grade Stainless Steel",
+    "prefix": "SMR",
+    "description": "Artisan architectural collection with frosted glass accents, crafted in SS 304 + J4 grade for enduring durability and timeless grace.",
+    "badge": "Active Collection",
+    "finishes": [
+      {
+        "code": "RG",
+        "name": "PVD Rose Gold",
+        "color": "#c98a7b"
+      },
+      {
+        "code": "G",
+        "name": "PVD Gold",
+        "color": "#d1b15e"
+      },
+      {
+        "code": "ZB",
+        "name": "Jet Black",
+        "color": "#1b1b1d"
+      },
+      {
+        "code": "C",
+        "name": "Chrome",
+        "color": "#d5d8dc"
+      }
+    ],
+    "heroImage": "/images/hero/smarnam-hero.webp",
+    "finishesSummary": "PVD Rose Gold / PVD Gold / Jet Black / Chrome"
+  },
+  {
+    "id": "satyam",
+    "name": "Satyam",
+    "hindiName": "सत्यम",
+    "material": "SS 304 + J4 Grade Stainless Steel",
+    "prefix": "SAT",
+    "description": "Bold square-profile contemporary design with precision laser edges and comprehensive 6-finish versatility for bespoke architectural projects.",
+    "badge": "Active Collection",
+    "finishes": [
+      {
+        "code": "AQ",
+        "name": "Antique",
+        "color": "#8d7a3f"
+      },
+      {
+        "code": "G",
+        "name": "PVD Gold",
+        "color": "#d1b15e"
+      },
+      {
+        "code": "ST",
+        "name": "Satin",
+        "color": "#c9c6bf"
+      },
+      {
+        "code": "ZB",
+        "name": "Jet Black",
+        "color": "#1b1b1d"
+      },
+      {
+        "code": "C",
+        "name": "Chrome",
+        "color": "#d5d8dc"
+      }
+    ],
+    "heroImage": "/images/hero/satyam-hero.webp",
+    "finishesSummary": "Antique / PVD Gold / Satin / Jet Black / Chrome"
+  },
+  {
+    "id": "divyam",
+    "name": "Divyam",
+    "hindiName": "दिव्यम",
+    "material": "SS 304 + J4 Grade Stainless Steel",
+    "prefix": "DIV",
+    "description": "Minimalist curve aesthetic with ergonomic contours and mirror-gloss finishes that elevate contemporary bath spaces.",
+    "badge": "Active Collection",
+    "finishes": [
+      {
+        "code": "RG",
+        "name": "PVD Rose Gold",
+        "color": "#c98a7b"
+      },
+      {
+        "code": "ZB",
+        "name": "Jet Black",
+        "color": "#1b1b1d"
+      },
+      {
+        "code": "C",
+        "name": "Chrome",
+        "color": "#d5d8dc"
+      }
+    ],
+    "heroImage": "/images/hero/divyam-hero.webp",
+    "finishesSummary": "PVD Rose Gold / Jet Black / Chrome"
+  },
+  {
+    "id": "niram",
+    "name": "Niram",
+    "hindiName": "निरम",
+    "material": "SS 202 High-Tensile Steel",
+    "prefix": "NIR",
+    "description": "Essential high-grade utility series designed for reliable everyday performance with sleek, functional ergonomics.",
+    "badge": "Value Series",
+    "finishes": [
+      {
+        "code": "C",
+        "name": "Chrome Mirror Finish",
+        "color": "#d5d8dc"
+      },
+      {
+        "code": "ST",
+        "name": "Satin Brush Finish",
+        "color": "#b4b7ba"
+      }
+    ]
+  },
+  {
+    "id": "antim",
+    "name": "Antim",
+    "hindiName": "अंतिम",
+    "material": "SS 202 High-Tensile Steel",
+    "prefix": "ANT",
+    "description": "Heavy-duty commercial & residential bathroom fittings engineered for high-traffic installations with zero maintenance.",
+    "badge": "Value Series",
+    "finishes": [
+      {
+        "code": "C",
+        "name": "Chrome Mirror Finish",
+        "color": "#d5d8dc"
+      }
+    ]
+  },
+  {
+    "id": "commercial",
+    "name": "Commercial & Specialty",
+    "hindiName": "कमर्शियल",
+    "material": "SS 304 / Toughened Glass",
+    "prefix": "COM",
+    "description": "Comprehensive range of grab bars, multi-tier glass racks, folding towel shelves, robe khutis, and designer napkin rings.",
+    "badge": "Architectural Series",
+    "finishes": [
+      {
+        "code": "C",
+        "name": "Chrome",
+        "color": "#d5d8dc"
+      },
+      {
+        "code": "ZB",
+        "name": "Jet Black",
+        "color": "#1b1b1d"
+      },
+      {
+        "code": "G",
+        "name": "PVD Gold",
+        "color": "#d1b15e"
+      },
+      {
+        "code": "RG",
+        "name": "PVD Rose Gold",
+        "color": "#c98a7b"
+      }
+    ]
+  }
+]
