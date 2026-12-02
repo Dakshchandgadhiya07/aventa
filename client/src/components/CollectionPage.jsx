@@ -77,44 +77,37 @@ export default function CollectionPage({
       {/* ====================================================================
           TOP DEDICATED HEADER FOR MULTI-PAGE COLLECTION VIEW
           ==================================================================== */}
-      <header className="main-header" style={{ position: 'sticky', top: 0, zIndex: 100 }}>
-        <div className="wrap bar" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '16px' }}>
-          {/* Logo & Back to Home */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+      <header className="main-header collection-page-header" style={{ position: 'sticky', top: 0, zIndex: 100 }}>
+        <div className="wrap bar collection-header-bar">
+          {/* Logo & Stylish Back to Home */}
+          <div className="collection-header-left">
             <a 
               href="/" 
               onClick={handleGoHome}
               className="brand-logo-wrap" 
               aria-label="Aventa Enterprise Home"
-              style={{ display: 'flex', alignItems: 'center' }}
+              style={{ display: 'flex', alignItems: 'center', flexShrink: 0 }}
             >
               <img 
                 src="/logo-dark.png" 
                 srcSet="/logo-dark@2x.png 2x, /logo-dark.png 1x" 
                 alt="Aventa Enterprise" 
                 height="42" 
-                style={{ height: '42px', width: 'auto' }} 
+                className="collection-header-logo"
               />
             </a>
 
-            {/* Back to Home Button */}
+            {/* Unique Architectural Luxury Back to Home Button */}
             <a 
               href="/"
               onClick={handleGoHome}
-              className="btn ghost sm"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                padding: '8px 14px',
-                fontSize: '13px',
-                fontWeight: 600,
-                borderRadius: '999px',
-                border: '1px solid var(--line)'
-              }}
+              className="luxury-back-home-btn"
+              aria-label="Back to Home"
             >
-              <ArrowLeft size={15} />
-              <span>Back to Home</span>
+              <span className="luxury-back-medallion" aria-hidden="true">
+                <ArrowLeft size={14} strokeWidth={2.4} />
+              </span>
+              <span className="luxury-back-label">Back to Home</span>
             </a>
           </div>
 
@@ -150,7 +143,7 @@ export default function CollectionPage({
           </div>
 
           {/* Right Action Buttons */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          <div className="collection-header-right">
             <button
               type="button"
               className="btn sm"
@@ -163,11 +156,10 @@ export default function CollectionPage({
               href={`https://wa.me/919737247396?text=Hello%20Aventa%2C%20I%20am%20viewing%20the%20${encodeURIComponent(activeCollection.name)}%20Collection%20and%20would%20like%20to%20enquire.`}
               target="_blank" 
               rel="noopener noreferrer"
-              className="btn ghost sm"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: '#16a34a' }}
+              className="btn ghost sm collection-header-wa"
             >
               <MessageCircle size={16} />
-              <span>WhatsApp</span>
+              <span className="collection-wa-text">WhatsApp</span>
             </a>
           </div>
         </div>
